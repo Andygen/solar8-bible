@@ -7,7 +7,8 @@ from bs4 import BeautifulSoup as Soup
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / 'assets'
-SOURCE = 'assets/playability/results-2026-12-14.csv'
+BASELINE = 'assets/playability/results-2026-12-14.csv'
+SOURCE = 'assets/playability/results-2026-12-14-retest.csv'
 DIFFICULTY = ['easy', 'normal', 'hard']
 LEVELS = ['Лёгкая', 'Обычная', 'Сложная']
 WORLDS = ['Меркурий', 'Венера', 'Земля', 'Марс',
@@ -15,7 +16,8 @@ WORLDS = ['Меркурий', 'Венера', 'Земля', 'Марс',
 IDLE = {'loss': 'Поражение', 'waiting_for_approach': 'Нужно сблизиться',
         'zero_scan_progress': 'Сканирование не началось'}
 SECTIONS = [('overview', 'Проверка кампании'), ('pace', 'Темп полёта'),
-            ('results', 'Все миссии'), ('gallery', 'Кадры из игры'),
+            ('results', 'Все миссии'), ('bosses', 'Восемь боссов'),
+            ('gallery', 'Кадры из игры'),
             ('method', 'Условия проверки'), ('references', 'Ориентиры')]
 
 def parse(text):
@@ -26,6 +28,9 @@ def duration(seconds):
 
 with (ROOT / SOURCE).open(encoding='utf-8-sig', newline='') as stream:
     rows = list(csv.DictReader(stream))
+with (ROOT / BASELINE).open(encoding='utf-8-sig', newline='') as stream:
+    baseline = list(csv.DictReader(stream))
+assert [(r['mission'],r['difficulty']) for r in rows] == [(r['mission'],r['difficulty']) for r in baseline]
 missions = {}
 for row in rows:
     missions.setdefault(row['mission'], []).append(row)
@@ -34,10 +39,17 @@ assert all([r['difficulty'] for r in results] == DIFFICULTY for results in missi
 assert all(r['outcome'] == 'win' and r['stationary_check'] in IDLE for r in rows)
 
 summaries = []
+comparison = []
 for key, label in zip(DIFFICULTY, LEVELS):
     flights = [r for r in rows if r['difficulty'] == key]
-    def total(field):
-        return sum(int(r[field]) for r in flights)
+    earlier = [r for r in baseline if r['difficulty'] == key]
+    def total(field, sample=flights):
+        return sum(int(r[field]) for r in sample)
+    cells = []
+    for metric in ['seconds','hull_damage','stars']:
+        fmt = duration if metric == 'seconds' else str
+        cells.append(f'<td>{fmt(total(metric, earlier))} → <b>{fmt(total(metric))}</b></td>')
+    comparison.append(f'<tr><th scope="row">{label}</th>{"".join(cells)}</tr>')
     clean = sum(int(r['hull_damage']) == 0 for r in flights)
     summaries.append(f'<tr><th scope="row">{label}</th><td>{duration(total("seconds"))}</td>'
                      f'<td>{total("targets")}</td><td>{clean} / 40</td><td>{total("stars")} / 120</td></tr>')
@@ -74,12 +86,27 @@ screens = [('venus-2-4', '2-4', 'Радиосвязь не закрывает у
            ('jupiter-5-4', '5-4', 'Прогресс сканирования и бонус'),
            ('neptune-8-2', '8-2', 'Кольца отсчитывают паузу сети'),
            ('neptune-8-5', '8-5', 'Цели и сложность на паузе')]
-photos = []
-for name, code, caption in screens:
-    image = f'assets/playability/{name}.png'
-    assert (ROOT / image).is_file()
-    photos.append(f'<figure><a href="{image}"><img src="{image}" alt="{caption}" loading="lazy"/></a>'
-                  f'<figcaption><b>{code}</b> · <span>{caption}</span></figcaption></figure>')
+bosses = [
+    'Меркурий · фаза 1. Два веера расходятся под разными углами, затем наступает пауза.',
+    'Венера · фаза 2. Шесть разрядов с крыльев отклоняются в грозовом потоке.',
+    'Земля · фаза 1. Четыре модуля одновременно накрывают отмеченную точку.',
+    'Марс · фаза 3. Семь шестерён идут по прямым дорожкам. В следующем залпе проход сместится.',
+    'Юпитер · фаза 2. Два потока огня изгибаются в вихре.',
+    'Сатурн · фаза 2. Вращающееся кольцо выпускает осколки, оставляя широкий проход.',
+    'Уран · фаза 3. Из разломов слева и справа по очереди вылетают пять стрел.',
+    'Нептун · фаза 2. Три узла создают перекрёстный огонь, затем по центру проходит импульс.',
+]
+
+def gallery(captures):
+    photos = []
+    for name, code, caption in captures:
+        image = f'assets/playability/{name}.png'
+        assert (ROOT / image).is_file()
+        photos.append(f'<figure><a href="{image}"><img src="{image}" alt="{caption}" loading="lazy"/></a>'
+                      f'<figcaption><b>{code}</b> · <span>{caption}</span></figcaption></figure>')
+    return ''.join(photos)
+
+boss_gallery = gallery((f'boss-{i}-5', f'{i}-5', caption) for i, caption in enumerate(bosses, 1))
 
 # Borrow the same header, search and footer controls used by the soundtrack page.
 page = parse((ROOT / 'music.html').read_text(encoding='utf8'))
@@ -97,15 +124,16 @@ page.main.append(parse(f"""
 <section id="overview">
 <div class="kicker">SOLAR 8 &nbsp; / &nbsp; 14.12.2026 &nbsp; / &nbsp; <span>Автоматическая проверка</span></div>
 <h1>Проверка кампании</h1>
-<p class="intro">На всех 40 миссиях от Меркурия до Нептуна автопилот нашёл путь к победе на каждой из трёх сложностей. Для трёх вылетов на высокой сложности пришлось сменить тактику.</p>
-<p class="stamp">Замеры 14 декабря 2026 года до переработки атак боссов. Учтены повторные попытки.</p>
+<p class="intro">После обновления атак боссов автопилот прошёл все 40 миссий на каждой из трёх сложностей. В пяти вылетах на высокой сложности ему пришлось сменить тактику.</p>
+<p class="stamp">Повторная проверка 14 декабря 2026 года. Ниже можно сравнить обе серии вылетов и скачать результаты каждой.</p>
 <div class="metrics">
 <div><strong>120 / 120</strong><span>Пройдено сочетаний миссий и сложности</span></div>
-<div><strong>59:09</strong><span>Сумма победных вылетов на обычной сложности</span></div>
+<div><strong>{duration(sum(int(r['seconds']) for r in rows if r['difficulty']=='normal'))}</strong><span>Сумма победных вылетов на обычной сложности</span></div>
 <div><strong>0 / 102</strong><span>Победы в бою без движения</span></div>
 </div>
 <p class="fine">Ещё в 18 проверках неподвижный корабль не смог начать сканирование. Их считали отдельно от боевых вылетов.</p>
 <a class="jump" href="#results">К результатам 40 миссий ↓</a>
+<a class="jump" href="#bosses">К атакам боссов ↓</a>
 </section>
 <section id="pace">
 <h2>Темп полёта</h2>
@@ -113,8 +141,14 @@ page.main.append(parse(f"""
 <div class="chart"><h3>Обычная сложность · секунды до и после изменений</h3>
 <ul>{''.join(chart)}</ul></div>
 <p>Пролёт мимо игрока больше не отнимает щит. Реле и транспорты по-прежнему нуждаются в защите. С Юпитера одна бонусная звезда связана с механикой миссии, вторая требует сохранить корпус.</p>
+<table class="totals comparison">
+<caption>До и после обновления атак боссов</caption>
+<thead><tr><th scope="col">Режим</th><th scope="col">Время</th><th scope="col">Урон корпусу</th><th scope="col">Звёзды</th></tr></thead>
+<tbody>{''.join(comparison)}</tbody></table>
+<p class="fine">Слева от стрелки указана сумма за 40 победных вылетов в первой проверке, справа — в повторной. На обычной сложности время изменилось всего на четыре секунды, а суммарный урон корпусу вырос с 4 до 7.</p>
+<a class="jump" href="{BASELINE}" download>Архив первой проверки · CSV</a>
 <table class="totals">
-<caption>Победные вылеты по сложности</caption>
+<caption>Повторная проверка · победные вылеты</caption>
 <thead><tr><th scope="col">Режим</th><th scope="col">Минуты</th><th scope="col">Цели</th><th scope="col">Целый корпус</th><th scope="col">Звёзды</th></tr></thead>
 <tbody>{''.join(summaries)}</tbody></table>
 <p class="fine">Счётчик игры включает разные виды целей, в том числе боссов. Значения времени указаны в минутах и секундах.</p>
@@ -127,21 +161,25 @@ page.main.append(parse(f"""
 <label><span class="sr-only">Планета</span><select id="planet"><option value="">Все планеты</option>{options}</select></label>
 <label><input id="retry" type="checkbox"/> Только со сменой тактики</label>
 <output for="planet retry" id="shown" aria-live="polite"></output></div>
-<a href="{SOURCE}" download>Скачать CSV · 120 вылетов</a></div>
+<a href="{SOURCE}" download>Повторная проверка · CSV</a></div>
 <p id="empty" hidden>Для этой планеты нет вылетов со сменой тактики. Снимите отметку или выберите другую планету.</p>
 <div class="records" tabindex="0" role="region" aria-label="Результаты по миссиям">
 <table><thead><tr><th scope="col">Миссия</th>{''.join(f'<th scope="col">{s}</th>' for s in LEVELS)}
 <th scope="col">Особенность или бонус</th><th scope="col">Без движения</th></tr></thead>
 <tbody>{''.join(table)}</tbody></table></div>
 </section>
+<section id="bosses"><h2>Восемь боссов</h2>
+<p class="stamp">Спойлеры. Галерея показывает финальные бои всех восьми глав.</p>
+<p>Для сравнения атак мы воспроизвели в игре по одной фазе каждого боя. Кадры постановочные. Нажмите на снимок, чтобы увидеть его целиком.</p>
+<div class="captures">{boss_gallery}</div></section>
 <section id="gallery"><h2>Кадры из игры</h2>
-<p>Снимки русской версии во время проверки интерфейса и специально подготовленных игровых ситуаций. Нажмите на кадр, чтобы его увеличить.</p>
-<div class="captures">{''.join(photos)}</div></section>
+<p>Архив первой проверки. Интерфейс и постановочные игровые ситуации в русской версии до обновления атак боссов.</p>
+<div class="captures">{gallery(screens)}</div></section>
 <section id="method"><h2>Условия проверки</h2>
 <p>Godot 4.7.2, поле 720 × 1280, шаг симуляции 1/60 секунды. Автопилоты знают маршруты и расположение угроз. Включены обычный урон, столкновения и подбор бонусов. Постоянные улучшения отключены. Время меню, загрузки, диалоги между вылетами и неудачные попытки в итоговую длительность не входят.</p>
-<p>Из 102 вылетов без манёвров 93 завершились поражением, а в 9 случаях корабль не приблизился к цели. В 18 отдельных проверках зоны сканирования за 165 секунд не достигли стартовой точки. Ещё 34 вылета на лёгкой сложности с полной прокачкой и без движения тоже не дали побед.</p>
+<p>В повторной проверке из 102 вылетов без манёвров 93 завершились поражением, в 9 случаях корабль не приблизился к цели. В 18 отдельных проверках зоны сканирования за 165 секунд не достигли стартовой точки. С полной прокачкой на лёгкой сложности без движения провели ещё 34 вылета в первой серии и 14 в главах 5–8 во второй. Побед не было.</p>
 <h3>Что проверить с игроками</h3>
-<p>На высокой сложности в 5-4, 6-1 и 6-3 первый маршрут привёл к поражению через 47, 88 и 64 секунды. Пилот, который заранее учитывал движение угроз, победил за 72, 92 и 72 секунды. Важно выяснить, успевают ли игроки заметить проход во льду и понять, когда покидать зону сканирования.</p>
+<p>До обновления на высокой сложности смена тактики понадобилась в 5-4, 6-1 и 6-3. При повторной проверке таких миссий стало пять. В 5-4, 6-2, 6-3, 6-4 и 7-4 победный вылет занял 72, 94, 70, 65 и 100 секунд соответственно. Важно проверить, успевают ли игроки заметить проход во льду, выйти из зоны сканирования и распознать направление атаки.</p>
 <p>Тесты показывают, что миссии проходимы. Они не измеряют процент побед игроков, задержку управления или нагрев телефона. Интерфейс проверялся в окнах 360 × 640 и 390 × 844.</p></section>
 <section id="references"><h2>Ориентиры</h2>
 <ul>

@@ -1673,6 +1673,94 @@
       }
     ]
   },
+  "assets/playability/boss-1-5.png": {
+    "sha256": "02f14d21a4d1",
+    "original_bytes": 425074,
+    "variants": [
+      {
+        "file": "assets/previews/boss-1-5-02f14d21a4d1-m4-320.webp",
+        "width": 180,
+        "bytes": 14894
+      }
+    ]
+  },
+  "assets/playability/boss-2-5.png": {
+    "sha256": "e7df7c99c9b2",
+    "original_bytes": 291112,
+    "variants": [
+      {
+        "file": "assets/previews/boss-2-5-e7df7c99c9b2-m4-320.webp",
+        "width": 180,
+        "bytes": 8756
+      }
+    ]
+  },
+  "assets/playability/boss-3-5.png": {
+    "sha256": "e6157d558cd1",
+    "original_bytes": 372734,
+    "variants": [
+      {
+        "file": "assets/previews/boss-3-5-e6157d558cd1-m4-320.webp",
+        "width": 180,
+        "bytes": 13736
+      }
+    ]
+  },
+  "assets/playability/boss-4-5.png": {
+    "sha256": "4429d9d3b900",
+    "original_bytes": 363044,
+    "variants": [
+      {
+        "file": "assets/previews/boss-4-5-4429d9d3b900-m4-320.webp",
+        "width": 180,
+        "bytes": 13092
+      }
+    ]
+  },
+  "assets/playability/boss-5-5.png": {
+    "sha256": "906b755ab28d",
+    "original_bytes": 276401,
+    "variants": [
+      {
+        "file": "assets/previews/boss-5-5-906b755ab28d-m4-320.webp",
+        "width": 180,
+        "bytes": 10936
+      }
+    ]
+  },
+  "assets/playability/boss-6-5.png": {
+    "sha256": "43f2a03f662c",
+    "original_bytes": 266847,
+    "variants": [
+      {
+        "file": "assets/previews/boss-6-5-43f2a03f662c-m4-320.webp",
+        "width": 180,
+        "bytes": 10918
+      }
+    ]
+  },
+  "assets/playability/boss-7-5.png": {
+    "sha256": "f9b9fe786af2",
+    "original_bytes": 164831,
+    "variants": [
+      {
+        "file": "assets/previews/boss-7-5-f9b9fe786af2-m4-320.webp",
+        "width": 180,
+        "bytes": 5062
+      }
+    ]
+  },
+  "assets/playability/boss-8-5.png": {
+    "sha256": "0b8439be8232",
+    "original_bytes": 166649,
+    "variants": [
+      {
+        "file": "assets/previews/boss-8-5-0b8439be8232-m4-320.webp",
+        "width": 180,
+        "bytes": 5604
+      }
+    ]
+  },
   "assets/playability/jupiter-5-4.png": {
     "sha256": "ac2c84db64cb",
     "original_bytes": 276958,
