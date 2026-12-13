@@ -1,5 +1,5 @@
 {
-  "revision": "2026-09-29-mars-complete",
+  "revision": "2026-12-14-outer-campaign",
   "bindings": [
     {
       "page": "scenario.html",
@@ -840,6 +840,850 @@
     {
       "page": "scenario.html",
       "id": "dlg.mars_4_5.ending.rook.005"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_1.briefing.navarro.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_1.briefing.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_1.briefing.navarro.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_1.wind.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_1.wind.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_1.wind.navarro.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_1.pulse.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_1.pulse.maya.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_1.ending.navarro.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_1.ending.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_1.ending.rook.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_2.briefing.navarro.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_2.briefing.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_2.briefing.navarro.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_2.storm.rook.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_2.emp.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_2.emp.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_2.emp.rook.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_2.ending.navarro.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_2.ending.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_3.briefing.navarro.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_3.briefing.rex.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_3.briefing.andygen.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_3.rescue.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_3.rescue.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_3.rescue.rook.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_3.rescue.rex.004"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_3.rescue.andygen.005"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_3.rescue.rex.006"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_3.rescue.rook.007"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_3.ending.andygen.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_3.ending.rex.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_4.baseline.maya.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_4.pulse.lena.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_4.pulse.max.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_4.ending.maya.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_4.ending.rook.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_4.ending.andygen.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_4.ending.rook.004"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_4.ending.vale.005"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_5.briefing.navarro.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_5.briefing.rook.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_5.phase2.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_5.phase2.rex.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_5.phase3.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_5.phase3.maya.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_5.phase3.andygen.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_5.ending.vale.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_5.ending.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.jupiter_5_5.ending.vale.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_1.briefing.maya.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_1.briefing.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_1.briefing.rook.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_1.ending.lena.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_1.ending.max.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_2.briefing.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_2.cover.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_2.ending.lena.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_2.ending.max.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_2.ending.lena.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_2.ending.max.004"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_3.extract.lena.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_3.extract.max.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_3.extract.lena.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_3.playback.solar.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_3.playback.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_3.playback.rook.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_3.perimeter.lena.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_3.perimeter.rook.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_4.briefing.solar.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_4.briefing.solar.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_4.briefing.lena.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_4.ending.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_4.ending.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_4.ending.vale.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_4.ending.andygen.004"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_4.ending.vale.005"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_4.ending.andygen.006"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_4.ending.vale.007"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_4.ending.maya.008"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_4.ending.andygen.009"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_4.ending.vale.010"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_4.ending.andygen.011"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_4.ending.vale.012"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_4.ending.vale.013"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_5.briefing.lena.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_5.briefing.max.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_5.phase3.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_5.phase3.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_5.ending.lena.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_5.ending.rook.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_5.ending.andygen.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_5.ending.vale.004"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.saturn_6_5.ending.andygen.005"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_1.briefing.yara.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_1.briefing.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_1.briefing.yara.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_1.history.yara.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_1.history.rook.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_1.history.yara.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_1.ending.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_1.ending.max.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_2.briefing.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_2.briefing.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_2.ending.max.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_2.ending.lena.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_2.ending.yara.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_3.briefing.yara.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_3.briefing.rook.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_3.briefing.andygen.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_3.scan.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_3.scan.maya.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_3.scan.max.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_3.ending.lena.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_3.ending.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_4.briefing.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_4.briefing.yara.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_4.briefing.andygen.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_4.shift.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_4.shift.maya.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_4.ending.vale.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_4.ending.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_4.ending.vale.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_5.briefing.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_5.briefing.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_5.briefing.rook.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_5.phase2.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_5.capture.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_5.capture.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_5.capture.rook.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_5.capture.andygen.004"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_5.capture.rook.005"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_5.capture.andygen.006"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_5.capture.rook.007"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_5.capture.system.008"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_5.ending.maya.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_5.ending.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_5.ending.maya.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_5.ending.andygen.004"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.uranus_7_5.ending.yara.005"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_1.briefing.ship_ai.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_1.briefing.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_1.briefing.ship_ai.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_1.ending.max.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_1.ending.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_1.ending.max.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_1.ending.max.004"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_1.ending.andygen.005"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_1.ending.max.006"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_1.ending.max.007"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_1.ending.andygen.008"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_1.ending.max.009"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_2.briefing.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_2.briefing.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_2.briefing.rook.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_2.briefing.andygen.004"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_2.memory.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_2.memory.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_2.memory.rook.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_2.memory.andygen.004"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_2.emissary.emissary.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_2.emissary.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_2.emissary.emissary.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_2.emissary.rook.004"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_2.emissary.emissary.005"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_2.cost.lena.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_2.cost.emissary.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_2.cost.andygen.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_2.ending.maya.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_2.ending.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_3.briefing.max.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_3.briefing.lena.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_3.briefing.rook.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_3.purge.lena.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_3.purge.max.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_3.purge.rook.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_3.switch.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_3.switch.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_3.switch.rook.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_3.ending.solar.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_3.ending.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_3.ending.solar.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_4.briefing.solar.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_4.briefing.cole.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_4.briefing.solar.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_4.fleet.rex.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_4.fleet.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_4.fleet.rex.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_4.ending.vale.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_4.ending.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.phase1.rook.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.phase1.maya.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.phase2.solar.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.phase2.rook.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.phase3.emissary.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.phase3.andygen.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.phase3.rook.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.ending.maya.001"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.ending.solar.002"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.ending.rex.003"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.ending.solar.004"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.ending.solar.005"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.ending.vale.006"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.ending.solar.007"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.ending.cole.008"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.ending.max.009"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.ending.rook.010"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.ending.cole.011"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.ending.max.012"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.ending.solar.013"
+    },
+    {
+      "page": "scenario.html",
+      "id": "dlg.neptune_8_5.ending.andygen.014"
     }
   ],
   "ambiguous": []

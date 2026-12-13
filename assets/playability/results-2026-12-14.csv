@@ -1,0 +1,121 @@
+﻿mission,title_ru,title_en,difficulty,outcome,seconds,targets,hull_damage,stars,stationary_check,prior_loss_seconds,note_ru,note_en
+1-1,ПЕРВЫЙ СИГНАЛ,FIRST SIGNAL,easy,win,126,62,0,3,loss,,Защитить реле при скачивании. Само реле остаётся уязвимым.,Protect the relay until the download completes.
+1-1,ПЕРВЫЙ СИГНАЛ,FIRST SIGNAL,normal,win,126,62,0,3,loss,,Защитить реле при скачивании. Само реле остаётся уязвимым.,Protect the relay until the download completes.
+1-1,ПЕРВЫЙ СИГНАЛ,FIRST SIGNAL,hard,win,128,62,0,3,loss,,Защитить реле при скачивании. Само реле остаётся уязвимым.,Protect the relay until the download completes.
+1-2,ГОРЯЩАЯ ОРБИТА,BURNING ORBIT,easy,win,93,86,0,2,loss,,После первого прохода нужно менять полосу между обломками.,Change lanes between debris fields after the first pass.
+1-2,ГОРЯЩАЯ ОРБИТА,BURNING ORBIT,normal,win,94,98,0,2,loss,,После первого прохода нужно менять полосу между обломками.,Change lanes between debris fields after the first pass.
+1-2,ГОРЯЩАЯ ОРБИТА,BURNING ORBIT,hard,win,93,106,1,2,loss,,После первого прохода нужно менять полосу между обломками.,Change lanes between debris fields after the first pass.
+1-3,СОЛНЕЧНАЯ ПЕЧЬ,SOLAR FURNACE,easy,win,133,107,0,3,loss,,Укрытия смещаются. Нельзя переждать все разряды по центру.,Follow the moving shelters to avoid the solar pulses.
+1-3,СОЛНЕЧНАЯ ПЕЧЬ,SOLAR FURNACE,normal,win,132,119,0,3,loss,,Укрытия смещаются. Нельзя переждать все разряды по центру.,Follow the moving shelters to avoid the solar pulses.
+1-3,СОЛНЕЧНАЯ ПЕЧЬ,SOLAR FURNACE,hard,win,133,131,0,3,loss,,Укрытия смещаются. Нельзя переждать все разряды по центру.,Follow the moving shelters to avoid the solar pulses.
+1-4,ЯДРО HELIOS,HELIOS CORE,easy,win,52,50,0,3,loss,,"Узлы, волны прикрытия и предупреждения перед залпом. Было 37 с.",Watch for warning cues as formations defend the nodes. Previously 37 s.
+1-4,ЯДРО HELIOS,HELIOS CORE,normal,win,56,62,0,3,loss,,"Узлы, волны прикрытия и предупреждения перед залпом. Было 37 с.",Watch for warning cues as formations defend the nodes. Previously 37 s.
+1-4,ЯДРО HELIOS,HELIOS CORE,hard,win,59,68,1,2,loss,,"Узлы, волны прикрытия и предупреждения перед залпом. Было 37 с.",Watch for warning cues as formations defend the nodes. Previously 37 s.
+1-5,СТРАЖ HELIOS,HELIOS WARDEN,easy,win,48,23,0,3,loss,,Вторая звезда требует сохранить корпус.,Keep the hull intact to earn the second star.
+1-5,СТРАЖ HELIOS,HELIOS WARDEN,normal,win,54,23,0,3,loss,,Вторая звезда требует сохранить корпус.,Keep the hull intact to earn the second star.
+1-5,СТРАЖ HELIOS,HELIOS WARDEN,hard,win,54,27,2,2,loss,,Вторая звезда требует сохранить корпус.,Keep the hull intact to earn the second star.
+2-1,СЛЕПОЙ СПУСК,BLIND DESCENT,easy,win,115,90,0,3,loss,,Фланговые атаки из облаков. Заранее видна точка удара.,Clouds hide the flankers. Watch for the strike marker.
+2-1,СЛЕПОЙ СПУСК,BLIND DESCENT,normal,win,116,102,0,3,loss,,Фланговые атаки из облаков. Заранее видна точка удара.,Clouds hide the flankers. Watch for the strike marker.
+2-1,СЛЕПОЙ СПУСК,BLIND DESCENT,hard,win,116,114,0,3,loss,,Фланговые атаки из облаков. Заранее видна точка удара.,Clouds hide the flankers. Watch for the strike marker.
+2-2,ПОТЕРЯННЫЙ СИГНАЛ,LOST SIGNAL,easy,win,59,51,0,3,waiting_for_approach,,Пять маяков с переходами между рядами. Было 42 с.,Switch lanes between five beacons. Previously 42 s.
+2-2,ПОТЕРЯННЫЙ СИГНАЛ,LOST SIGNAL,normal,win,60,57,0,3,waiting_for_approach,,Пять маяков с переходами между рядами. Было 42 с.,Switch lanes between five beacons. Previously 42 s.
+2-2,ПОТЕРЯННЫЙ СИГНАЛ,LOST SIGNAL,hard,win,60,60,0,3,waiting_for_approach,,Пять маяков с переходами между рядами. Было 42 с.,Switch lanes between five beacons. Previously 42 s.
+2-3,КИСЛОТНЫЙ ФРОНТ,ACID FRONT,easy,win,119,84,0,3,loss,,Двигаться с чистым потоком и восстанавливать щит.,Follow the clear air stream to replenish your shield.
+2-3,КИСЛОТНЫЙ ФРОНТ,ACID FRONT,normal,win,119,96,0,3,loss,,Двигаться с чистым потоком и восстанавливать щит.,Follow the clear air stream to replenish your shield.
+2-3,КИСЛОТНЫЙ ФРОНТ,ACID FRONT,hard,win,120,104,0,2,loss,,Двигаться с чистым потоком и восстанавливать щит.,Follow the clear air stream to replenish your shield.
+2-4,АТМОСФЕРНАЯ ЦИТАДЕЛЬ,ATMOSPHERIC CITADEL,easy,win,53,35,0,3,loss,,В новых секторах выходят патрули. Было 37 с.,Patrols enter from new sectors. Previously 37 s.
+2-4,АТМОСФЕРНАЯ ЦИТАДЕЛЬ,ATMOSPHERIC CITADEL,normal,win,57,40,0,3,loss,,В новых секторах выходят патрули. Было 37 с.,Patrols enter from new sectors. Previously 37 s.
+2-4,АТМОСФЕРНАЯ ЦИТАДЕЛЬ,ATMOSPHERIC CITADEL,hard,win,60,46,0,3,loss,,В новых секторах выходят патрули. Было 37 с.,Patrols enter from new sectors. Previously 37 s.
+2-5,ГОЛОС В БУРЕ,VOICE IN THE STORM,easy,win,89,12,0,3,loss,,Учитывать интервалы между разрядами и фазы босса.,Track the lightning cycle through each boss phase.
+2-5,ГОЛОС В БУРЕ,VOICE IN THE STORM,normal,win,91,12,0,3,loss,,Учитывать интервалы между разрядами и фазы босса.,Track the lightning cycle through each boss phase.
+2-5,ГОЛОС В БУРЕ,VOICE IN THE STORM,hard,win,94,12,0,3,loss,,Учитывать интервалы между разрядами и фазы босса.,Track the lightning cycle through each boss phase.
+3-1,ЗАКРЫТОЕ НЕБО,CLOSED SKY,easy,win,110,74,0,3,loss,,Избегать опасных секторов и не задевать нейтралов.,Avoid hazardous sectors and spare neutral units.
+3-1,ЗАКРЫТОЕ НЕБО,CLOSED SKY,normal,win,110,82,0,3,loss,,Избегать опасных секторов и не задевать нейтралов.,Avoid hazardous sectors and spare neutral units.
+3-1,ЗАКРЫТОЕ НЕБО,CLOSED SKY,hard,win,110,90,0,3,loss,,Избегать опасных секторов и не задевать нейтралов.,Avoid hazardous sectors and spare neutral units.
+3-2,КОРИДОР ЭВАКУАЦИИ,EVACUATION CORRIDOR,easy,win,100,63,0,3,loss,,Защита конвоя теперь требует прикрыть фланги и в конце пути.,Cover both flanks until the last transport clears the route.
+3-2,КОРИДОР ЭВАКУАЦИИ,EVACUATION CORRIDOR,normal,win,100,75,0,3,loss,,Защита конвоя теперь требует прикрыть фланги и в конце пути.,Cover both flanks until the last transport clears the route.
+3-2,КОРИДОР ЭВАКУАЦИИ,EVACUATION CORRIDOR,hard,win,100,83,0,3,loss,,Защита конвоя теперь требует прикрыть фланги и в конце пути.,Cover both flanks until the last transport clears the route.
+3-3,МЁРТВАЯ ОРБИТА,DEAD ORBIT,easy,win,138,52,0,2,waiting_for_approach,,Нужно подойти к реле. Дольше всех на обычной сложности.,Approach the relay. The longest mission on Normal.
+3-3,МЁРТВАЯ ОРБИТА,DEAD ORBIT,normal,win,138,58,0,2,waiting_for_approach,,Нужно подойти к реле. Дольше всех на обычной сложности.,Approach the relay. The longest mission on Normal.
+3-3,МЁРТВАЯ ОРБИТА,DEAD ORBIT,hard,win,146,63,0,2,waiting_for_approach,,Нужно подойти к реле. Дольше всех на обычной сложности.,Approach the relay. The longest mission on Normal.
+3-4,ЛИНИЯ AEGIS,AEGIS LINE,easy,win,103,46,0,2,waiting_for_approach,,Войти в зону пилона и сохранить ядро.,Enter the pylon zone and keep the core intact.
+3-4,ЛИНИЯ AEGIS,AEGIS LINE,normal,win,119,56,0,2,waiting_for_approach,,Войти в зону пилона и сохранить ядро.,Enter the pylon zone and keep the core intact.
+3-4,ЛИНИЯ AEGIS,AEGIS LINE,hard,win,104,55,0,2,waiting_for_approach,,Войти в зону пилона и сохранить ядро.,Enter the pylon zone and keep the core intact.
+3-5,ЩИТ ЗЕМЛИ,SHIELD OF EARTH,easy,win,90,12,0,2,loss,,Исправлен переход после щита. Для второй звезды нужно сберечь корпус.,Shield transition fixed. Protect your hull for the second star.
+3-5,ЩИТ ЗЕМЛИ,SHIELD OF EARTH,normal,win,97,14,1,1,loss,,Исправлен переход после щита. Для второй звезды нужно сберечь корпус.,Shield transition fixed. Protect your hull for the second star.
+3-5,ЩИТ ЗЕМЛИ,SHIELD OF EARTH,hard,win,103,14,0,2,loss,,Исправлен переход после щита. Для второй звезды нужно сберечь корпус.,Shield transition fixed. Protect your hull for the second star.
+4-1,КРАСНАЯ ЛИНИЯ,RED LINE,easy,win,126,80,0,3,loss,,Траектория фиксируется при предупреждении за 3 с до пересечения.,The trajectory locks in three seconds before the crossing.
+4-1,КРАСНАЯ ЛИНИЯ,RED LINE,normal,win,126,92,0,3,loss,,Траектория фиксируется при предупреждении за 3 с до пересечения.,The trajectory locks in three seconds before the crossing.
+4-1,КРАСНАЯ ЛИНИЯ,RED LINE,hard,win,126,104,0,3,loss,,Траектория фиксируется при предупреждении за 3 с до пересечения.,The trajectory locks in three seconds before the crossing.
+4-2,ФАБРИКА БЕЗ СМЕНЫ,FACTORY WITHOUT SHIFT,easy,win,51,30,0,3,loss,,Подкрепления выходят после отключения линий. Было 39 с и 13 целей.,Disabling the lines triggers reinforcements. Previously 39 s and 13 targets.
+4-2,ФАБРИКА БЕЗ СМЕНЫ,FACTORY WITHOUT SHIFT,normal,win,63,44,0,3,loss,,Подкрепления выходят после отключения линий. Было 39 с и 13 целей.,Disabling the lines triggers reinforcements. Previously 39 s and 13 targets.
+4-2,ФАБРИКА БЕЗ СМЕНЫ,FACTORY WITHOUT SHIFT,hard,win,68,54,0,3,loss,,Подкрепления выходят после отключения линий. Было 39 с и 13 целей.,Disabling the lines triggers reinforcements. Previously 39 s and 13 targets.
+4-3,NOVA,NOVA,easy,win,101,42,0,3,loss,,Защищать узлы памяти во время считывания. Статус вынесен из-под панели.,Protect the memory nodes during extraction. The panel now leaves the readout visible.
+4-3,NOVA,NOVA,normal,win,101,48,0,3,loss,,Защищать узлы памяти во время считывания. Статус вынесен из-под панели.,Protect the memory nodes during extraction. The panel now leaves the readout visible.
+4-3,NOVA,NOVA,hard,win,101,51,0,3,loss,,Защищать узлы памяти во время считывания. Статус вынесен из-под панели.,Protect the memory nodes during extraction. The panel now leaves the readout visible.
+4-4,ЧУЖОЙ ШАБЛОН,FOREIGN TEMPLATE,easy,win,88,40,0,3,loss,,"Прикрывать все образцы, в том числе уже считанные.","Guard every sample, even after it has been scanned."
+4-4,ЧУЖОЙ ШАБЛОН,FOREIGN TEMPLATE,normal,win,88,46,0,3,loss,,"Прикрывать все образцы, в том числе уже считанные.","Guard every sample, even after it has been scanned."
+4-4,ЧУЖОЙ ШАБЛОН,FOREIGN TEMPLATE,hard,win,87,49,0,3,loss,,"Прикрывать все образцы, в том числе уже считанные.","Guard every sample, even after it has been scanned."
+4-5,МЕГАСБОРЩИК,ASSEMBLER PRIME,easy,win,68,3,0,2,loss,,Учитывать ремонт и окна сканирования. Счётчик целей не отражает все фазы.,Watch for repairs and scan windows. The target counter does not track every phase.
+4-5,МЕГАСБОРЩИК,ASSEMBLER PRIME,normal,win,80,5,0,2,loss,,Учитывать ремонт и окна сканирования. Счётчик целей не отражает все фазы.,Watch for repairs and scan windows. The target counter does not track every phase.
+4-5,МЕГАСБОРЩИК,ASSEMBLER PRIME,hard,win,81,5,0,2,loss,,Учитывать ремонт и окна сканирования. Счётчик целей не отражает все фазы.,Watch for repairs and scan windows. The target counter does not track every phase.
+5-1,ГРАНИЦА ШТОРМА,STORM EDGE,easy,win,90,49,0,3,loss,,Не касайтесь боковых границ,Stay clear of both side edges
+5-1,ГРАНИЦА ШТОРМА,STORM EDGE,normal,win,90,63,0,3,loss,,Не касайтесь боковых границ,Stay clear of both side edges
+5-1,ГРАНИЦА ШТОРМА,STORM EDGE,hard,win,90,72,0,3,loss,,Не касайтесь боковых границ,Stay clear of both side edges
+5-2,МОЛНИЕВАЯ СТЕНА,LIGHTNING WALL,easy,win,92,54,0,3,loss,,Уклонитесь от всех молний,Dodge every lightning strike
+5-2,МОЛНИЕВАЯ СТЕНА,LIGHTNING WALL,normal,win,92,63,0,3,loss,,Уклонитесь от всех молний,Dodge every lightning strike
+5-2,МОЛНИЕВАЯ СТЕНА,LIGHTNING WALL,hard,win,92,76,0,3,loss,,Уклонитесь от всех молний,Dodge every lightning strike
+5-3,КРАСНОЕ ПЯТНО,RED SPOT,easy,win,94,54,0,3,loss,,Не входите в центр вихря,Stay out of the vortex core
+5-3,КРАСНОЕ ПЯТНО,RED SPOT,normal,win,94,67,0,3,loss,,Не входите в центр вихря,Stay out of the vortex core
+5-3,КРАСНОЕ ПЯТНО,RED SPOT,hard,win,94,76,0,3,loss,,Не входите в центр вихря,Stay out of the vortex core
+5-4,ВЕКТОР,VECTOR,easy,win,65,40,0,3,zero_scan_progress,,Просканируйте три точки за 75 с,Scan all three points within 75 s
+5-4,ВЕКТОР,VECTOR,normal,win,67,49,0,3,zero_scan_progress,,Просканируйте три точки за 75 с,Scan all three points within 75 s
+5-4,ВЕКТОР,VECTOR,hard,win,72,63,0,3,zero_scan_progress,47,Просканируйте три точки за 75 с,Scan all three points within 75 s
+5-5,ОКО БУРИ,EYE OF THE STORM,easy,win,60,26,0,3,loss,,Избегайте молний в бою с боссом,Dodge all lightning during the boss fight
+5-5,ОКО БУРИ,EYE OF THE STORM,normal,win,75,31,0,3,loss,,Избегайте молний в бою с боссом,Dodge all lightning during the boss fight
+5-5,ОКО БУРИ,EYE OF THE STORM,hard,win,74,35,2,2,loss,,Избегайте молний в бою с боссом,Dodge all lightning during the boss fight
+6-1,КОЛЬЦА,RINGS,easy,win,92,54,0,3,loss,,Пройдите все проёмы без столкновений,Clear every gap without hitting ice
+6-1,КОЛЬЦА,RINGS,normal,win,92,63,0,3,loss,,Пройдите все проёмы без столкновений,Clear every gap without hitting ice
+6-1,КОЛЬЦА,RINGS,hard,win,92,76,0,3,loss,88,Пройдите все проёмы без столкновений,Clear every gap without hitting ice
+6-2,ЛЕДЯНОЙ ПОТОК,ICE STREAM,easy,win,94,54,0,3,loss,,Пусть лёд остановит 3 снаряда или корабля,Let ice block 3 shots or ships
+6-2,ЛЕДЯНОЙ ПОТОК,ICE STREAM,normal,win,94,67,2,2,loss,,Пусть лёд остановит 3 снаряда или корабля,Let ice block 3 shots or ships
+6-2,ЛЕДЯНОЙ ПОТОК,ICE STREAM,hard,win,94,76,2,2,loss,,Пусть лёд остановит 3 снаряда или корабля,Let ice block 3 shots or ships
+6-3,АРХИВ MNEMOSYNE,MNEMOSYNE ARCHIVE,easy,win,65,40,0,3,zero_scan_progress,,Уничтожьте 10 дронов стирания,Destroy 10 purge drones
+6-3,АРХИВ MNEMOSYNE,MNEMOSYNE ARCHIVE,normal,win,67,49,0,3,zero_scan_progress,,Уничтожьте 10 дронов стирания,Destroy 10 purge drones
+6-3,АРХИВ MNEMOSYNE,MNEMOSYNE ARCHIVE,hard,win,72,63,0,3,zero_scan_progress,64,Уничтожьте 10 дронов стирания,Destroy 10 purge drones
+6-4,ДО MERCURY,BEFORE MERCURY,easy,win,63,36,0,3,zero_scan_progress,,Пройдите маршрут за 76 с,Trace the route within 76 s
+6-4,ДО MERCURY,BEFORE MERCURY,normal,win,63,45,1,2,zero_scan_progress,,Пройдите маршрут за 76 с,Trace the route within 76 s
+6-4,ДО MERCURY,BEFORE MERCURY,hard,win,64,58,1,2,zero_scan_progress,,Пройдите маршрут за 76 с,Trace the route within 76 s
+6-5,СТИРАНИЕ,ERASURE,easy,win,60,26,0,3,loss,,Остановите стирание с запасом в 40 с,Stop the purge with 40 s to spare
+6-5,СТИРАНИЕ,ERASURE,normal,win,69,31,0,3,loss,,Остановите стирание с запасом в 40 с,Stop the purge with 40 s to spare
+6-5,СТИРАНИЕ,ERASURE,hard,win,74,35,0,3,loss,,Остановите стирание с запасом в 40 с,Stop the purge with 40 s to spare
+7-1,ТИХИЙ СЕКТОР,SILENT SECTOR,easy,win,64,9,0,3,zero_scan_progress,,Сканируйте один маяк 18 с подряд,Scan one beacon for 18 s straight
+7-1,ТИХИЙ СЕКТОР,SILENT SECTOR,normal,win,64,12,0,3,zero_scan_progress,,Сканируйте один маяк 18 с подряд,Scan one beacon for 18 s straight
+7-1,ТИХИЙ СЕКТОР,SILENT SECTOR,hard,win,65,15,0,3,zero_scan_progress,,Сканируйте один маяк 18 с подряд,Scan one beacon for 18 s straight
+7-2,ХОЛОДНЫЙ ДРЕЙФ,COLD DRIFT,easy,win,96,54,0,3,loss,,Проведите в холоде не более 10 с,Spend at most 10 s in the cold
+7-2,ХОЛОДНЫЙ ДРЕЙФ,COLD DRIFT,normal,win,96,67,0,3,loss,,Проведите в холоде не более 10 с,Spend at most 10 s in the cold
+7-2,ХОЛОДНЫЙ ДРЕЙФ,COLD DRIFT,hard,win,96,81,2,2,loss,,Проведите в холоде не более 10 с,Spend at most 10 s in the cold
+7-3,ОБЪЕКТ,THE OBJECT,easy,win,63,9,0,3,zero_scan_progress,,Следуйте за объектом 25 с подряд,Track the object for 25 s straight
+7-3,ОБЪЕКТ,THE OBJECT,normal,win,63,12,0,3,zero_scan_progress,,Следуйте за объектом 25 с подряд,Track the object for 25 s straight
+7-3,ОБЪЕКТ,THE OBJECT,hard,win,63,12,0,3,zero_scan_progress,,Следуйте за объектом 25 с подряд,Track the object for 25 s straight
+7-4,ПЕРВЫЙ КОНТАКТ,FIRST CONTACT,easy,win,100,58,0,3,loss,,Уклонитесь от всех снарядов,Dodge every enemy projectile
+7-4,ПЕРВЫЙ КОНТАКТ,FIRST CONTACT,normal,win,100,72,0,3,loss,,Уклонитесь от всех снарядов,Dodge every enemy projectile
+7-4,ПЕРВЫЙ КОНТАКТ,FIRST CONTACT,hard,win,100,85,0,2,loss,,Уклонитесь от всех снарядов,Dodge every enemy projectile
+7-5,НУЛЕВАЯ ФОРМА,NULL FORM,easy,win,61,23,0,3,loss,,Победите Null Vessel за 55 с,Defeat Null Vessel within 55 s
+7-5,НУЛЕВАЯ ФОРМА,NULL FORM,normal,win,66,28,0,3,loss,,Победите Null Vessel за 55 с,Defeat Null Vessel within 55 s
+7-5,НУЛЕВАЯ ФОРМА,NULL FORM,hard,win,72,32,1,2,loss,,Победите Null Vessel за 55 с,Defeat Null Vessel within 55 s
+8-1,БЕЗ ГОЛОСА,WITHOUT A VOICE,easy,win,96,54,0,3,loss,,Уничтожьте 20 кораблей без радара,Destroy 20 ships without radar
+8-1,БЕЗ ГОЛОСА,WITHOUT A VOICE,normal,win,96,67,0,3,loss,,Уничтожьте 20 кораблей без радара,Destroy 20 ships without radar
+8-1,БЕЗ ГОЛОСА,WITHOUT A VOICE,hard,win,96,81,1,2,loss,,Уничтожьте 20 кораблей без радара,Destroy 20 ships without radar
+8-2,ЭМИССАР,EMISSARY,easy,win,98,49,0,3,loss,,Сбейте 3 корабля за время пауз сети,Destroy 3 ships during network pauses
+8-2,ЭМИССАР,EMISSARY,normal,win,98,67,0,3,loss,,Сбейте 3 корабля за время пауз сети,Destroy 3 ships during network pauses
+8-2,ЭМИССАР,EMISSARY,hard,win,98,67,1,2,loss,,Сбейте 3 корабля за время пауз сети,Destroy 3 ships during network pauses
+8-3,РАЗРЫВ СЕТИ,BREAK THE NETWORK,easy,win,64,40,0,3,zero_scan_progress,,Удерживайте ядро 30 с подряд,Hold the core for 30 s straight
+8-3,РАЗРЫВ СЕТИ,BREAK THE NETWORK,normal,win,64,49,0,3,zero_scan_progress,,Удерживайте ядро 30 с подряд,Hold the core for 30 s straight
+8-3,РАЗРЫВ СЕТИ,BREAK THE NETWORK,hard,win,65,58,0,2,zero_scan_progress,,Удерживайте ядро 30 с подряд,Hold the core for 30 s straight
+8-4,ОБЩИЙ ВРАГ,COMMON ENEMY,easy,win,102,78,0,3,loss,,Вместе с флотом уничтожьте 55 кораблей,Destroy 55 ships with the fleet
+8-4,ОБЩИЙ ВРАГ,COMMON ENEMY,normal,win,102,96,0,3,loss,,Вместе с флотом уничтожьте 55 кораблей,Destroy 55 ships with the fleet
+8-4,ОБЩИЙ ВРАГ,COMMON ENEMY,hard,win,102,114,1,2,loss,,Вместе с флотом уничтожьте 55 кораблей,Destroy 55 ships with the fleet
+8-5,ЗА ПРЕДЕЛАМИ СВЕТА,BEYOND THE LIGHT,easy,win,63,23,0,3,loss,,Уклонитесь от всех снарядов в финальной фазе,Dodge all shots in the final phase
+8-5,ЗА ПРЕДЕЛАМИ СВЕТА,BEYOND THE LIGHT,normal,win,70,28,0,2,loss,,Уклонитесь от всех снарядов в финальной фазе,Dodge all shots in the final phase
+8-5,ЗА ПРЕДЕЛАМИ СВЕТА,BEYOND THE LIGHT,hard,win,77,32,0,2,loss,,Уклонитесь от всех снарядов в финальной фазе,Dodge all shots in the final phase

@@ -1673,6 +1673,50 @@
       }
     ]
   },
+  "assets/playability/jupiter-5-4.png": {
+    "sha256": "ac2c84db64cb",
+    "original_bytes": 276958,
+    "variants": [
+      {
+        "file": "assets/previews/jupiter-5-4-ac2c84db64cb-m4-320.webp",
+        "width": 180,
+        "bytes": 8770
+      }
+    ]
+  },
+  "assets/playability/neptune-8-2.png": {
+    "sha256": "e7bf56a04760",
+    "original_bytes": 255775,
+    "variants": [
+      {
+        "file": "assets/previews/neptune-8-2-e7bf56a04760-m4-320.webp",
+        "width": 180,
+        "bytes": 8308
+      }
+    ]
+  },
+  "assets/playability/neptune-8-5.png": {
+    "sha256": "12e5d9236085",
+    "original_bytes": 130292,
+    "variants": [
+      {
+        "file": "assets/previews/neptune-8-5-12e5d9236085-m4-320.webp",
+        "width": 148,
+        "bytes": 4026
+      }
+    ]
+  },
+  "assets/playability/venus-2-4.png": {
+    "sha256": "9cdc48aeafa9",
+    "original_bytes": 518376,
+    "variants": [
+      {
+        "file": "assets/previews/venus-2-4-9cdc48aeafa9-m4-320.webp",
+        "width": 148,
+        "bytes": 10942
+      }
+    ]
+  },
   "assets/portraits/andygen-cover-pose-neutral.png": {
     "sha256": "a7164627f6bc",
     "original_bytes": 2341254,

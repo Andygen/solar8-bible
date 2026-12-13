@@ -10,7 +10,12 @@
     "REX",
     "COLE",
     "SOLAR",
-    "NOVA"
+    "NOVA",
+    "NAVARRO",
+    "YARA",
+    "EMISSARY",
+    "SHIP AI",
+    "SYSTEM"
   ],
   "entries": [
     {
@@ -3108,8 +3113,2114 @@
       "trigger": "reveal",
       "order": 3,
       "legacy_text": "The factory."
+    },
+    {
+      "id": "dlg.jupiter_5_1.briefing.navarro.001",
+      "speaker": "NAVARRO",
+      "mission": "jupiter_5_1",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 1,
+      "legacy_text": "Storm Edge Control to Andygen. I have you on scope. Don't fight the wind. Cross it when it turns."
+    },
+    {
+      "id": "dlg.jupiter_5_1.briefing.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "jupiter_5_1",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 2,
+      "legacy_text": "You make that sound easy."
+    },
+    {
+      "id": "dlg.jupiter_5_1.briefing.navarro.003",
+      "speaker": "NAVARRO",
+      "mission": "jupiter_5_1",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 3,
+      "legacy_text": "After twenty-six years, it gets less surprising."
+    },
+    {
+      "id": "dlg.jupiter_5_1.wind.rook.001",
+      "speaker": "ROOK",
+      "mission": "jupiter_5_1",
+      "context": "outer_sector",
+      "trigger": "wind",
+      "order": 1,
+      "legacy_text": "Wind shear shifting left. Compensate now."
+    },
+    {
+      "id": "dlg.jupiter_5_1.wind.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "jupiter_5_1",
+      "context": "outer_sector",
+      "trigger": "wind",
+      "order": 2,
+      "legacy_text": "You could've mentioned the planet moves the ship for me."
+    },
+    {
+      "id": "dlg.jupiter_5_1.wind.navarro.003",
+      "speaker": "NAVARRO",
+      "mission": "jupiter_5_1",
+      "context": "outer_sector",
+      "trigger": "wind",
+      "order": 3,
+      "legacy_text": "Jupiter is helpful like that."
+    },
+    {
+      "id": "dlg.jupiter_5_1.pulse.rook.001",
+      "speaker": "ROOK",
+      "mission": "jupiter_5_1",
+      "context": "outer_sector",
+      "trigger": "pulse",
+      "order": 1,
+      "legacy_text": "Command pulse detected. Direction inconsistent with local SOLAR traffic."
+    },
+    {
+      "id": "dlg.jupiter_5_1.pulse.maya.002",
+      "speaker": "MAYA",
+      "mission": "jupiter_5_1",
+      "context": "outer_sector",
+      "trigger": "pulse",
+      "order": 2,
+      "legacy_text": "Save the vector. I'll compare it with Venus noise."
+    },
+    {
+      "id": "dlg.jupiter_5_1.ending.navarro.001",
+      "speaker": "NAVARRO",
+      "mission": "jupiter_5_1",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 1,
+      "legacy_text": "If you're chasing signals in this atmosphere, you're either very good or very stupid."
+    },
+    {
+      "id": "dlg.jupiter_5_1.ending.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "jupiter_5_1",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 2,
+      "legacy_text": "I get that a lot."
+    },
+    {
+      "id": "dlg.jupiter_5_1.ending.rook.003",
+      "speaker": "ROOK",
+      "mission": "jupiter_5_1",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 3,
+      "legacy_text": "Both classifications remain plausible."
+    },
+    {
+      "id": "dlg.jupiter_5_2.briefing.navarro.001",
+      "speaker": "NAVARRO",
+      "mission": "jupiter_5_2",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 1,
+      "legacy_text": "Lightning front ahead. Don't trust the bright ones."
+    },
+    {
+      "id": "dlg.jupiter_5_2.briefing.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "jupiter_5_2",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 2,
+      "legacy_text": "Which ones do I trust?"
+    },
+    {
+      "id": "dlg.jupiter_5_2.briefing.navarro.003",
+      "speaker": "NAVARRO",
+      "mission": "jupiter_5_2",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 3,
+      "legacy_text": "The quiet gaps."
+    },
+    {
+      "id": "dlg.jupiter_5_2.storm.rook.001",
+      "speaker": "ROOK",
+      "mission": "jupiter_5_2",
+      "context": "outer_sector",
+      "trigger": "storm",
+      "order": 1,
+      "legacy_text": "Electrical saturation rising. Leave the marked lane."
+    },
+    {
+      "id": "dlg.jupiter_5_2.storm.rook.002",
+      "speaker": "ROOK",
+      "mission": "jupiter_5_2",
+      "context": "outer_sector",
+      "trigger": "storm",
+      "order": 2,
+      "legacy_text": "Discharge imminent."
+    },
+    {
+      "id": "dlg.jupiter_5_2.emp.rook.001",
+      "speaker": "ROOK",
+      "mission": "jupiter_5_2",
+      "context": "outer_sector",
+      "trigger": "emp",
+      "order": 1,
+      "legacy_text": "Sensor suite degraded. Restoring tactical overlay."
+    },
+    {
+      "id": "dlg.jupiter_5_2.emp.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "jupiter_5_2",
+      "context": "outer_sector",
+      "trigger": "emp",
+      "order": 2,
+      "legacy_text": "I can still see the big planet."
+    },
+    {
+      "id": "dlg.jupiter_5_2.emp.rook.003",
+      "speaker": "ROOK",
+      "mission": "jupiter_5_2",
+      "context": "outer_sector",
+      "trigger": "emp",
+      "order": 3,
+      "legacy_text": "Encouraging."
+    },
+    {
+      "id": "dlg.jupiter_5_2.ending.navarro.001",
+      "speaker": "NAVARRO",
+      "mission": "jupiter_5_2",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 1,
+      "legacy_text": "You made it through the wall. Next one's worse."
+    },
+    {
+      "id": "dlg.jupiter_5_2.ending.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "jupiter_5_2",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 2,
+      "legacy_text": "You really know how to welcome guests."
+    },
+    {
+      "id": "dlg.jupiter_5_3.briefing.navarro.001",
+      "speaker": "NAVARRO",
+      "mission": "jupiter_5_3",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 1,
+      "legacy_text": "You're skimming the outer wall of the Great Red Spot. Stay out of the dark bands."
+    },
+    {
+      "id": "dlg.jupiter_5_3.briefing.rex.002",
+      "speaker": "REX",
+      "mission": "jupiter_5_3",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 2,
+      "legacy_text": "I'll take your high side."
+    },
+    {
+      "id": "dlg.jupiter_5_3.briefing.andygen.003",
+      "speaker": "ANDYGEN",
+      "mission": "jupiter_5_3",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 3,
+      "legacy_text": "Keep up."
+    },
+    {
+      "id": "dlg.jupiter_5_3.rescue.rook.001",
+      "speaker": "ROOK",
+      "mission": "jupiter_5_3",
+      "context": "outer_sector",
+      "trigger": "rescue",
+      "order": 1,
+      "legacy_text": "Flight control authority reduced. Vortex capture in four seconds."
+    },
+    {
+      "id": "dlg.jupiter_5_3.rescue.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "jupiter_5_3",
+      "context": "outer_sector",
+      "trigger": "rescue",
+      "order": 2,
+      "legacy_text": "Compensating."
+    },
+    {
+      "id": "dlg.jupiter_5_3.rescue.rook.003",
+      "speaker": "ROOK",
+      "mission": "jupiter_5_3",
+      "context": "outer_sector",
+      "trigger": "rescue",
+      "order": 3,
+      "legacy_text": "Insufficient."
+    },
+    {
+      "id": "dlg.jupiter_5_3.rescue.rex.004",
+      "speaker": "REX",
+      "mission": "jupiter_5_3",
+      "context": "outer_sector",
+      "trigger": "rescue",
+      "order": 4,
+      "legacy_text": "Stop fighting it. I'm pulling you out."
+    },
+    {
+      "id": "dlg.jupiter_5_3.rescue.andygen.005",
+      "speaker": "ANDYGEN",
+      "mission": "jupiter_5_3",
+      "context": "outer_sector",
+      "trigger": "rescue",
+      "order": 5,
+      "legacy_text": "I had it."
+    },
+    {
+      "id": "dlg.jupiter_5_3.rescue.rex.006",
+      "speaker": "REX",
+      "mission": "jupiter_5_3",
+      "context": "outer_sector",
+      "trigger": "rescue",
+      "order": 6,
+      "legacy_text": "Of course you did."
+    },
+    {
+      "id": "dlg.jupiter_5_3.rescue.rook.007",
+      "speaker": "ROOK",
+      "mission": "jupiter_5_3",
+      "context": "outer_sector",
+      "trigger": "rescue",
+      "order": 7,
+      "legacy_text": "For the record, he did not."
+    },
+    {
+      "id": "dlg.jupiter_5_3.ending.andygen.001",
+      "speaker": "ANDYGEN",
+      "mission": "jupiter_5_3",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 1,
+      "legacy_text": "I owe you one."
+    },
+    {
+      "id": "dlg.jupiter_5_3.ending.rex.002",
+      "speaker": "REX",
+      "mission": "jupiter_5_3",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 2,
+      "legacy_text": "Don't make me collect."
+    },
+    {
+      "id": "dlg.jupiter_5_4.briefing.maya.001",
+      "speaker": "MAYA",
+      "mission": "jupiter_5_4",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 1,
+      "legacy_text": "Three points. Hold each one long enough for a reading."
+    },
+    {
+      "id": "dlg.jupiter_5_4.briefing.rook.002",
+      "speaker": "ROOK",
+      "mission": "jupiter_5_4",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 2,
+      "legacy_text": "Comparing all three readings will give us the direction of the signal."
+    },
+    {
+      "id": "dlg.jupiter_5_4.baseline.maya.001",
+      "speaker": "MAYA",
+      "mission": "jupiter_5_4",
+      "context": "outer_sector",
+      "trigger": "baseline",
+      "order": 1,
+      "legacy_text": "First baseline locked. Hold position."
+    },
+    {
+      "id": "dlg.jupiter_5_4.baseline.rook.002",
+      "speaker": "ROOK",
+      "mission": "jupiter_5_4",
+      "context": "outer_sector",
+      "trigger": "baseline",
+      "order": 2,
+      "legacy_text": "Stay inside the circle. Outside it the scan pauses."
+    },
+    {
+      "id": "dlg.jupiter_5_4.pulse.lena.001",
+      "speaker": "LENA",
+      "mission": "jupiter_5_4",
+      "context": "outer_sector",
+      "trigger": "pulse",
+      "order": 1,
+      "legacy_text": "Pulse structure matches Mars. Timing does not."
+    },
+    {
+      "id": "dlg.jupiter_5_4.pulse.max.002",
+      "speaker": "MAX",
+      "mission": "jupiter_5_4",
+      "context": "outer_sector",
+      "trigger": "pulse",
+      "order": 2,
+      "legacy_text": "Meaning someone is relaying it over distance."
+    },
+    {
+      "id": "dlg.jupiter_5_4.ending.maya.001",
+      "speaker": "MAYA",
+      "mission": "jupiter_5_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 1,
+      "legacy_text": "Triangulation locked. Sending vector to ROOK."
+    },
+    {
+      "id": "dlg.jupiter_5_4.ending.rook.002",
+      "speaker": "ROOK",
+      "mission": "jupiter_5_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 2,
+      "legacy_text": "Command origin is outside the inner system."
+    },
+    {
+      "id": "dlg.jupiter_5_4.ending.andygen.003",
+      "speaker": "ANDYGEN",
+      "mission": "jupiter_5_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 3,
+      "legacy_text": "How far outside?"
+    },
+    {
+      "id": "dlg.jupiter_5_4.ending.rook.004",
+      "speaker": "ROOK",
+      "mission": "jupiter_5_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 4,
+      "legacy_text": "Beyond Saturn. Direction remains unresolved."
+    },
+    {
+      "id": "dlg.jupiter_5_4.ending.vale.005",
+      "speaker": "VALE",
+      "mission": "jupiter_5_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 5,
+      "legacy_text": "Nobody shares that result outside this channel."
+    },
+    {
+      "id": "dlg.jupiter_5_5.briefing.navarro.001",
+      "speaker": "NAVARRO",
+      "mission": "jupiter_5_5",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 1,
+      "legacy_text": "That's the old storm relay. Or what's left of it."
+    },
+    {
+      "id": "dlg.jupiter_5_5.briefing.rook.002",
+      "speaker": "ROOK",
+      "mission": "jupiter_5_5",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 2,
+      "legacy_text": "Power output exceeds original design by four hundred percent."
+    },
+    {
+      "id": "dlg.jupiter_5_5.phase1.rook.001",
+      "speaker": "ROOK",
+      "mission": "jupiter_5_5",
+      "context": "outer_sector",
+      "trigger": "phase1",
+      "order": 1,
+      "legacy_text": "Relay arms are charging. Watch both tips."
+    },
+    {
+      "id": "dlg.jupiter_5_5.phase2.rook.001",
+      "speaker": "ROOK",
+      "mission": "jupiter_5_5",
+      "context": "outer_sector",
+      "trigger": "phase2",
+      "order": 1,
+      "legacy_text": "Gravity pulse charging. Maintain outward thrust."
+    },
+    {
+      "id": "dlg.jupiter_5_5.phase2.rex.002",
+      "speaker": "REX",
+      "mission": "jupiter_5_5",
+      "context": "outer_sector",
+      "trigger": "phase2",
+      "order": 2,
+      "legacy_text": "I'll clear your left. Stay off the centerline."
+    },
+    {
+      "id": "dlg.jupiter_5_5.phase3.rook.001",
+      "speaker": "ROOK",
+      "mission": "jupiter_5_5",
+      "context": "outer_sector",
+      "trigger": "phase3",
+      "order": 1,
+      "legacy_text": "External transmitter exposed. Antenna orientation confirmed."
+    },
+    {
+      "id": "dlg.jupiter_5_5.phase3.maya.002",
+      "speaker": "MAYA",
+      "mission": "jupiter_5_5",
+      "context": "outer_sector",
+      "trigger": "phase3",
+      "order": 2,
+      "legacy_text": "It's pointing out-system."
+    },
+    {
+      "id": "dlg.jupiter_5_5.phase3.andygen.003",
+      "speaker": "ANDYGEN",
+      "mission": "jupiter_5_5",
+      "context": "outer_sector",
+      "trigger": "phase3",
+      "order": 3,
+      "legacy_text": "So we've been listening to an incoming call."
+    },
+    {
+      "id": "dlg.jupiter_5_5.ending.vale.001",
+      "speaker": "VALE",
+      "mission": "jupiter_5_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 1,
+      "legacy_text": "There's an autonomous SOLAR archive in Saturn orbit. It predates the incident."
+    },
+    {
+      "id": "dlg.jupiter_5_5.ending.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "jupiter_5_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 2,
+      "legacy_text": "You sound like you already knew that."
+    },
+    {
+      "id": "dlg.jupiter_5_5.ending.vale.003",
+      "speaker": "VALE",
+      "mission": "jupiter_5_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 3,
+      "legacy_text": "Get there first. Then we talk."
+    },
+    {
+      "id": "dlg.saturn_6_1.briefing.maya.001",
+      "speaker": "MAYA",
+      "mission": "saturn_6_1",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 1,
+      "legacy_text": "I could fly this all day."
+    },
+    {
+      "id": "dlg.saturn_6_1.briefing.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "saturn_6_1",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 2,
+      "legacy_text": "Finally, a planet with taste."
+    },
+    {
+      "id": "dlg.saturn_6_1.briefing.rook.003",
+      "speaker": "ROOK",
+      "mission": "saturn_6_1",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 3,
+      "legacy_text": "Saturn is not responsible for your aesthetic approval."
+    },
+    {
+      "id": "dlg.saturn_6_1.ice.rook.001",
+      "speaker": "ROOK",
+      "mission": "saturn_6_1",
+      "context": "outer_sector",
+      "trigger": "ice",
+      "order": 1,
+      "legacy_text": "Ice crossing our path. Find the gap."
+    },
+    {
+      "id": "dlg.saturn_6_1.ice.maya.002",
+      "speaker": "MAYA",
+      "mission": "saturn_6_1",
+      "context": "outer_sector",
+      "trigger": "ice",
+      "order": 2,
+      "legacy_text": "Follow the gap as it moves."
+    },
+    {
+      "id": "dlg.saturn_6_1.ending.lena.001",
+      "speaker": "LENA",
+      "mission": "saturn_6_1",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 1,
+      "legacy_text": "Mnemosyne Archive is still powered. Barely."
+    },
+    {
+      "id": "dlg.saturn_6_1.ending.max.002",
+      "speaker": "MAX",
+      "mission": "saturn_6_1",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 2,
+      "legacy_text": "Barely is my favorite condition. Means nobody updated it."
+    },
+    {
+      "id": "dlg.saturn_6_2.briefing.rook.001",
+      "speaker": "ROOK",
+      "mission": "saturn_6_2",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 1,
+      "legacy_text": "Large fragments can block incoming fire."
+    },
+    {
+      "id": "dlg.saturn_6_2.briefing.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "saturn_6_2",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 2,
+      "legacy_text": "Can we hide behind it?"
+    },
+    {
+      "id": "dlg.saturn_6_2.briefing.rook.003",
+      "speaker": "ROOK",
+      "mission": "saturn_6_2",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 3,
+      "legacy_text": "Yes. Keep clear of the ice itself."
+    },
+    {
+      "id": "dlg.saturn_6_2.cover.maya.001",
+      "speaker": "MAYA",
+      "mission": "saturn_6_2",
+      "context": "outer_sector",
+      "trigger": "cover",
+      "order": 1,
+      "legacy_text": "Let the ice take the next volley."
+    },
+    {
+      "id": "dlg.saturn_6_2.cover.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "saturn_6_2",
+      "context": "outer_sector",
+      "trigger": "cover",
+      "order": 2,
+      "legacy_text": "Now you're speaking my language."
+    },
+    {
+      "id": "dlg.saturn_6_2.ending.lena.001",
+      "speaker": "LENA",
+      "mission": "saturn_6_2",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 1,
+      "legacy_text": "I'm linked to Mnemosyne. Keep the archive isolated until I say otherwise."
+    },
+    {
+      "id": "dlg.saturn_6_2.ending.max.002",
+      "speaker": "MAX",
+      "mission": "saturn_6_2",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 2,
+      "legacy_text": "Direct archive link confirmed."
+    },
+    {
+      "id": "dlg.saturn_6_2.ending.lena.003",
+      "speaker": "LENA",
+      "mission": "saturn_6_2",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 3,
+      "legacy_text": "Your sandbox still explodes?"
+    },
+    {
+      "id": "dlg.saturn_6_2.ending.max.004",
+      "speaker": "MAX",
+      "mission": "saturn_6_2",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 4,
+      "legacy_text": "Only when it's working."
+    },
+    {
+      "id": "dlg.saturn_6_3.briefing.lena.001",
+      "speaker": "LENA",
+      "mission": "saturn_6_3",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 1,
+      "legacy_text": "Mnemosyne kept its memory offline. We need to read three blocks."
+    },
+    {
+      "id": "dlg.saturn_6_3.briefing.max.002",
+      "speaker": "MAX",
+      "mission": "saturn_6_3",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 2,
+      "legacy_text": "Watch for purge drones while we extract them."
+    },
+    {
+      "id": "dlg.saturn_6_3.ending.lena.001",
+      "speaker": "LENA",
+      "mission": "saturn_6_3",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 1,
+      "legacy_text": "All three blocks are safe. I have the record from before Mercury went dark."
+    },
+    {
+      "id": "dlg.saturn_6_3.extract.lena.001",
+      "speaker": "LENA",
+      "mission": "saturn_6_3",
+      "context": "outer_sector",
+      "trigger": "extract",
+      "order": 1,
+      "legacy_text": "Archive block one is clean. Reading pre-incident memory."
+    },
+    {
+      "id": "dlg.saturn_6_3.extract.max.002",
+      "speaker": "MAX",
+      "mission": "saturn_6_3",
+      "context": "outer_sector",
+      "trigger": "extract",
+      "order": 2,
+      "legacy_text": "No adaptive response?"
+    },
+    {
+      "id": "dlg.saturn_6_3.extract.lena.003",
+      "speaker": "LENA",
+      "mission": "saturn_6_3",
+      "context": "outer_sector",
+      "trigger": "extract",
+      "order": 3,
+      "legacy_text": "Nothing. This copy never joined the live network."
+    },
+    {
+      "id": "dlg.saturn_6_3.playback.solar.001",
+      "speaker": "SOLAR",
+      "mission": "saturn_6_3",
+      "context": "outer_sector",
+      "trigger": "playback",
+      "order": 1,
+      "legacy_text": "Outer-system survey complete. No collision threats detected."
+    },
+    {
+      "id": "dlg.saturn_6_3.playback.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "saturn_6_3",
+      "context": "outer_sector",
+      "trigger": "playback",
+      "order": 2,
+      "legacy_text": "Same voice."
+    },
+    {
+      "id": "dlg.saturn_6_3.playback.rook.003",
+      "speaker": "ROOK",
+      "mission": "saturn_6_3",
+      "context": "outer_sector",
+      "trigger": "playback",
+      "order": 3,
+      "legacy_text": "Different behavior."
+    },
+    {
+      "id": "dlg.saturn_6_3.perimeter.lena.001",
+      "speaker": "LENA",
+      "mission": "saturn_6_3",
+      "context": "outer_sector",
+      "trigger": "perimeter",
+      "order": 1,
+      "legacy_text": "The memory is offline. The outer defense controller is not."
+    },
+    {
+      "id": "dlg.saturn_6_3.perimeter.rook.002",
+      "speaker": "ROOK",
+      "mission": "saturn_6_3",
+      "context": "outer_sector",
+      "trigger": "perimeter",
+      "order": 2,
+      "legacy_text": "Extraction detected. The controller is ordering physical destruction."
+    },
+    {
+      "id": "dlg.saturn_6_3.purge.rook.001",
+      "speaker": "ROOK",
+      "mission": "saturn_6_3",
+      "context": "outer_sector",
+      "trigger": "purge",
+      "order": 1,
+      "legacy_text": "Purge drones are closing in on the archive."
+    },
+    {
+      "id": "dlg.saturn_6_3.purge.lena.002",
+      "speaker": "LENA",
+      "mission": "saturn_6_3",
+      "context": "outer_sector",
+      "trigger": "purge",
+      "order": 2,
+      "legacy_text": "Keep reading. We need all three blocks."
+    },
+    {
+      "id": "dlg.saturn_6_4.briefing.solar.001",
+      "speaker": "SOLAR",
+      "mission": "saturn_6_4",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 1,
+      "legacy_text": "Unidentified object detected beyond Saturn vector. Probability of artificial origin: ninety-six percent."
+    },
+    {
+      "id": "dlg.saturn_6_4.briefing.solar.002",
+      "speaker": "SOLAR",
+      "mission": "saturn_6_4",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 2,
+      "legacy_text": "Requesting authorization to isolate planetary nodes."
+    },
+    {
+      "id": "dlg.saturn_6_4.briefing.lena.003",
+      "speaker": "LENA",
+      "mission": "saturn_6_4",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 3,
+      "legacy_text": "Timestamp: eleven hours before Mercury went dark."
+    },
+    {
+      "id": "dlg.saturn_6_4.ending.rook.001",
+      "speaker": "ROOK",
+      "mission": "saturn_6_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 1,
+      "legacy_text": "Recipient list includes Admiral Marcus Vale."
+    },
+    {
+      "id": "dlg.saturn_6_4.ending.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "saturn_6_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 2,
+      "legacy_text": "You knew."
+    },
+    {
+      "id": "dlg.saturn_6_4.ending.vale.003",
+      "speaker": "VALE",
+      "mission": "saturn_6_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 3,
+      "legacy_text": "I knew there was a signal."
+    },
+    {
+      "id": "dlg.saturn_6_4.ending.andygen.004",
+      "speaker": "ANDYGEN",
+      "mission": "saturn_6_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 4,
+      "legacy_text": "You sent me to Mercury anyway."
+    },
+    {
+      "id": "dlg.saturn_6_4.ending.vale.005",
+      "speaker": "VALE",
+      "mission": "saturn_6_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 5,
+      "legacy_text": "I sent the best pilot I had."
+    },
+    {
+      "id": "dlg.saturn_6_4.ending.andygen.006",
+      "speaker": "ANDYGEN",
+      "mission": "saturn_6_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 6,
+      "legacy_text": "That's not an answer."
+    },
+    {
+      "id": "dlg.saturn_6_4.ending.vale.007",
+      "speaker": "VALE",
+      "mission": "saturn_6_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 7,
+      "legacy_text": "It was the only answer that mattered then."
+    },
+    {
+      "id": "dlg.saturn_6_4.ending.maya.008",
+      "speaker": "MAYA",
+      "mission": "saturn_6_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 8,
+      "legacy_text": "Andygen."
+    },
+    {
+      "id": "dlg.saturn_6_4.ending.andygen.009",
+      "speaker": "ANDYGEN",
+      "mission": "saturn_6_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 9,
+      "legacy_text": "Not now."
+    },
+    {
+      "id": "dlg.saturn_6_4.ending.vale.010",
+      "speaker": "VALE",
+      "mission": "saturn_6_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 10,
+      "legacy_text": "The isolation request waited for command review. The network was compromised before approval."
+    },
+    {
+      "id": "dlg.saturn_6_4.ending.andygen.011",
+      "speaker": "ANDYGEN",
+      "mission": "saturn_6_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 11,
+      "legacy_text": "And you kept the warning from us."
+    },
+    {
+      "id": "dlg.saturn_6_4.ending.vale.012",
+      "speaker": "VALE",
+      "mission": "saturn_6_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 12,
+      "legacy_text": "Yes. I feared a shutdown we were not ready for. You should have had the full report."
+    },
+    {
+      "id": "dlg.saturn_6_4.ending.vale.013",
+      "speaker": "VALE",
+      "mission": "saturn_6_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 13,
+      "legacy_text": "I am releasing the complete log to this team. No more filtered briefings."
+    },
+    {
+      "id": "dlg.saturn_6_5.briefing.lena.001",
+      "speaker": "LENA",
+      "mission": "saturn_6_5",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 1,
+      "legacy_text": "Archive Guardian is initiating physical purge."
+    },
+    {
+      "id": "dlg.saturn_6_5.briefing.max.002",
+      "speaker": "MAX",
+      "mission": "saturn_6_5",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 2,
+      "legacy_text": "Of course the backup has a self-destructing librarian."
+    },
+    {
+      "id": "dlg.saturn_6_5.phase1.rook.001",
+      "speaker": "ROOK",
+      "mission": "saturn_6_5",
+      "context": "outer_sector",
+      "trigger": "phase1",
+      "order": 1,
+      "legacy_text": "Erasure countdown active. Monitor the timer."
+    },
+    {
+      "id": "dlg.saturn_6_5.phase1.lena.002",
+      "speaker": "LENA",
+      "mission": "saturn_6_5",
+      "context": "outer_sector",
+      "trigger": "phase1",
+      "order": 2,
+      "legacy_text": "Stop the Guardian before it wipes the archive."
+    },
+    {
+      "id": "dlg.saturn_6_5.phase3.rook.001",
+      "speaker": "ROOK",
+      "mission": "saturn_6_5",
+      "context": "outer_sector",
+      "trigger": "phase3",
+      "order": 1,
+      "legacy_text": "One intact external-observation record remains."
+    },
+    {
+      "id": "dlg.saturn_6_5.phase3.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "saturn_6_5",
+      "context": "outer_sector",
+      "trigger": "phase3",
+      "order": 2,
+      "legacy_text": "Then that's the one we keep."
+    },
+    {
+      "id": "dlg.saturn_6_5.ending.lena.001",
+      "speaker": "LENA",
+      "mission": "saturn_6_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 1,
+      "legacy_text": "Record recovered. Physical observation source: Uranus Deep Watch."
+    },
+    {
+      "id": "dlg.saturn_6_5.ending.rook.002",
+      "speaker": "ROOK",
+      "mission": "saturn_6_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 2,
+      "legacy_text": "The station logged the object visually before communications failed."
+    },
+    {
+      "id": "dlg.saturn_6_5.ending.andygen.003",
+      "speaker": "ANDYGEN",
+      "mission": "saturn_6_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 3,
+      "legacy_text": "Then we're going to look at it ourselves."
+    },
+    {
+      "id": "dlg.saturn_6_5.ending.vale.004",
+      "speaker": "VALE",
+      "mission": "saturn_6_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 4,
+      "legacy_text": "Andygen—"
+    },
+    {
+      "id": "dlg.saturn_6_5.ending.andygen.005",
+      "speaker": "ANDYGEN",
+      "mission": "saturn_6_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 5,
+      "legacy_text": "You can brief me on the way."
+    },
+    {
+      "id": "dlg.uranus_7_1.briefing.yara.001",
+      "speaker": "YARA",
+      "mission": "uranus_7_1",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 1,
+      "legacy_text": "Deep Watch to Andygen. You're entering our blind arc."
+    },
+    {
+      "id": "dlg.uranus_7_1.briefing.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "uranus_7_1",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 2,
+      "legacy_text": "You say that like the rest of this place isn't blind."
+    },
+    {
+      "id": "dlg.uranus_7_1.briefing.yara.003",
+      "speaker": "YARA",
+      "mission": "uranus_7_1",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 3,
+      "legacy_text": "You'll understand when you see it."
+    },
+    {
+      "id": "dlg.uranus_7_1.history.yara.001",
+      "speaker": "YARA",
+      "mission": "uranus_7_1",
+      "context": "outer_sector",
+      "trigger": "history",
+      "order": 1,
+      "legacy_text": "We've tracked the object for nineteen days. It changed course three times."
+    },
+    {
+      "id": "dlg.uranus_7_1.history.rook.002",
+      "speaker": "ROOK",
+      "mission": "uranus_7_1",
+      "context": "outer_sector",
+      "trigger": "history",
+      "order": 2,
+      "legacy_text": "No propulsion signature?"
+    },
+    {
+      "id": "dlg.uranus_7_1.history.yara.003",
+      "speaker": "YARA",
+      "mission": "uranus_7_1",
+      "context": "outer_sector",
+      "trigger": "history",
+      "order": 3,
+      "legacy_text": "None we recognize."
+    },
+    {
+      "id": "dlg.uranus_7_1.ending.rook.001",
+      "speaker": "ROOK",
+      "mission": "uranus_7_1",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 1,
+      "legacy_text": "Residual energy detected on the debris."
+    },
+    {
+      "id": "dlg.uranus_7_1.ending.max.002",
+      "speaker": "MAX",
+      "mission": "uranus_7_1",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 2,
+      "legacy_text": "Send it. If that matches Mars, nobody gets to call it coincidence again."
+    },
+    {
+      "id": "dlg.uranus_7_2.briefing.rook.001",
+      "speaker": "ROOK",
+      "mission": "uranus_7_2",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 1,
+      "legacy_text": "Cryogenic particulate field ahead. Control response will slow."
+    },
+    {
+      "id": "dlg.uranus_7_2.briefing.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "uranus_7_2",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 2,
+      "legacy_text": "Finally. Something around here moves slower than Vale's briefings."
+    },
+    {
+      "id": "dlg.uranus_7_2.ending.max.001",
+      "speaker": "MAX",
+      "mission": "uranus_7_2",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 1,
+      "legacy_text": "Energy profile is a match. Same family as the Mars control module."
+    },
+    {
+      "id": "dlg.uranus_7_2.ending.lena.002",
+      "speaker": "LENA",
+      "mission": "uranus_7_2",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 2,
+      "legacy_text": "Then the physical source is already here."
+    },
+    {
+      "id": "dlg.uranus_7_2.ending.yara.003",
+      "speaker": "YARA",
+      "mission": "uranus_7_2",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 3,
+      "legacy_text": "That asteroid isn't an asteroid."
+    },
+    {
+      "id": "dlg.uranus_7_3.briefing.yara.001",
+      "speaker": "YARA",
+      "mission": "uranus_7_3",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 1,
+      "legacy_text": "Object is moving."
+    },
+    {
+      "id": "dlg.uranus_7_3.briefing.rook.002",
+      "speaker": "ROOK",
+      "mission": "uranus_7_3",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 2,
+      "legacy_text": "Acceleration confirmed. No visible exhaust."
+    },
+    {
+      "id": "dlg.uranus_7_3.briefing.andygen.003",
+      "speaker": "ANDYGEN",
+      "mission": "uranus_7_3",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 3,
+      "legacy_text": "Now it's officially interesting."
+    },
+    {
+      "id": "dlg.uranus_7_3.scan.rook.001",
+      "speaker": "ROOK",
+      "mission": "uranus_7_3",
+      "context": "outer_sector",
+      "trigger": "scan",
+      "order": 1,
+      "legacy_text": "Maintain range. Do not fire on the primary structure."
+    },
+    {
+      "id": "dlg.uranus_7_3.scan.maya.002",
+      "speaker": "MAYA",
+      "mission": "uranus_7_3",
+      "context": "outer_sector",
+      "trigger": "scan",
+      "order": 2,
+      "legacy_text": "I'm seeing the same geometry we found on Mars."
+    },
+    {
+      "id": "dlg.uranus_7_3.scan.max.003",
+      "speaker": "MAX",
+      "mission": "uranus_7_3",
+      "context": "outer_sector",
+      "trigger": "scan",
+      "order": 3,
+      "legacy_text": "Not similar. Same construction logic."
+    },
+    {
+      "id": "dlg.uranus_7_3.ending.lena.001",
+      "speaker": "LENA",
+      "mission": "uranus_7_3",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 1,
+      "legacy_text": "We have a physical match."
+    },
+    {
+      "id": "dlg.uranus_7_3.ending.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "uranus_7_3",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 2,
+      "legacy_text": "So somebody sent the code."
+    },
+    {
+      "id": "dlg.uranus_7_4.briefing.rook.001",
+      "speaker": "ROOK",
+      "mission": "uranus_7_4",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 1,
+      "legacy_text": "Unknown vessel separating from the structure."
+    },
+    {
+      "id": "dlg.uranus_7_4.briefing.yara.002",
+      "speaker": "YARA",
+      "mission": "uranus_7_4",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 2,
+      "legacy_text": "No database match."
+    },
+    {
+      "id": "dlg.uranus_7_4.briefing.andygen.003",
+      "speaker": "ANDYGEN",
+      "mission": "uranus_7_4",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 3,
+      "legacy_text": "We noticed."
+    },
+    {
+      "id": "dlg.uranus_7_4.shift.rook.001",
+      "speaker": "ROOK",
+      "mission": "uranus_7_4",
+      "context": "outer_sector",
+      "trigger": "shift",
+      "order": 1,
+      "legacy_text": "Attack geometry changing. Previous prediction invalid."
+    },
+    {
+      "id": "dlg.uranus_7_4.shift.maya.002",
+      "speaker": "MAYA",
+      "mission": "uranus_7_4",
+      "context": "outer_sector",
+      "trigger": "shift",
+      "order": 2,
+      "legacy_text": "They're not flying formations. They're drawing them."
+    },
+    {
+      "id": "dlg.uranus_7_4.ending.vale.001",
+      "speaker": "VALE",
+      "mission": "uranus_7_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 1,
+      "legacy_text": "All channels are now restricted. Nobody outside this group gets the footage."
+    },
+    {
+      "id": "dlg.uranus_7_4.ending.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "uranus_7_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 2,
+      "legacy_text": "Still keeping secrets?"
+    },
+    {
+      "id": "dlg.uranus_7_4.ending.vale.003",
+      "speaker": "VALE",
+      "mission": "uranus_7_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 3,
+      "legacy_text": "Trying to keep a panic from arriving before the facts."
+    },
+    {
+      "id": "dlg.uranus_7_5.briefing.rook.001",
+      "speaker": "ROOK",
+      "mission": "uranus_7_5",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 1,
+      "legacy_text": "Large unknown vessel. No weapons profile. No propulsion model."
+    },
+    {
+      "id": "dlg.uranus_7_5.briefing.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "uranus_7_5",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 2,
+      "legacy_text": "You sound offended."
+    },
+    {
+      "id": "dlg.uranus_7_5.briefing.rook.003",
+      "speaker": "ROOK",
+      "mission": "uranus_7_5",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 3,
+      "legacy_text": "I dislike incomplete data."
+    },
+    {
+      "id": "dlg.uranus_7_5.phase2.rook.001",
+      "speaker": "ROOK",
+      "mission": "uranus_7_5",
+      "context": "outer_sector",
+      "trigger": "phase2",
+      "order": 1,
+      "legacy_text": "Spatial displacement detected. Reacquiring target."
+    },
+    {
+      "id": "dlg.uranus_7_5.phase2.maya.002",
+      "speaker": "MAYA",
+      "mission": "uranus_7_5",
+      "context": "outer_sector",
+      "trigger": "phase2",
+      "order": 2,
+      "legacy_text": "Watch the edges. The rifts open before they fire."
+    },
+    {
+      "id": "dlg.uranus_7_5.capture.rook.001",
+      "speaker": "ROOK",
+      "mission": "uranus_7_5",
+      "context": "outer_sector",
+      "trigger": "capture",
+      "order": 1,
+      "legacy_text": "Foreign process entering flight control."
+    },
+    {
+      "id": "dlg.uranus_7_5.capture.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "uranus_7_5",
+      "context": "outer_sector",
+      "trigger": "capture",
+      "order": 2,
+      "legacy_text": "Cut the link."
+    },
+    {
+      "id": "dlg.uranus_7_5.capture.rook.003",
+      "speaker": "ROOK",
+      "mission": "uranus_7_5",
+      "context": "outer_sector",
+      "trigger": "capture",
+      "order": 3,
+      "legacy_text": "It has locked the navigation interface. I can draw the capture into my core."
+    },
+    {
+      "id": "dlg.uranus_7_5.capture.andygen.004",
+      "speaker": "ANDYGEN",
+      "mission": "uranus_7_5",
+      "context": "outer_sector",
+      "trigger": "capture",
+      "order": 4,
+      "legacy_text": "ROOK, get back in the ship."
+    },
+    {
+      "id": "dlg.uranus_7_5.capture.rook.005",
+      "speaker": "ROOK",
+      "mission": "uranus_7_5",
+      "context": "outer_sector",
+      "trigger": "capture",
+      "order": 5,
+      "legacy_text": "For once, I strongly recommend you do not argue."
+    },
+    {
+      "id": "dlg.uranus_7_5.capture.andygen.006",
+      "speaker": "ANDYGEN",
+      "mission": "uranus_7_5",
+      "context": "outer_sector",
+      "trigger": "capture",
+      "order": 6,
+      "legacy_text": "ROOK."
+    },
+    {
+      "id": "dlg.uranus_7_5.capture.rook.007",
+      "speaker": "ROOK",
+      "mission": "uranus_7_5",
+      "context": "outer_sector",
+      "trigger": "capture",
+      "order": 7,
+      "legacy_text": "Andygen. Fly."
+    },
+    {
+      "id": "dlg.uranus_7_5.capture.system.008",
+      "speaker": "SYSTEM",
+      "mission": "uranus_7_5",
+      "context": "outer_sector",
+      "trigger": "capture",
+      "order": 8,
+      "legacy_text": "TACTICAL CORE DISCONNECTED."
+    },
+    {
+      "id": "dlg.uranus_7_5.ending.maya.001",
+      "speaker": "MAYA",
+      "mission": "uranus_7_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 1,
+      "legacy_text": "Andygen?"
+    },
+    {
+      "id": "dlg.uranus_7_5.ending.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "uranus_7_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 2,
+      "legacy_text": "I'm here."
+    },
+    {
+      "id": "dlg.uranus_7_5.ending.maya.003",
+      "speaker": "MAYA",
+      "mission": "uranus_7_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 3,
+      "legacy_text": "And ROOK?"
+    },
+    {
+      "id": "dlg.uranus_7_5.ending.andygen.004",
+      "speaker": "ANDYGEN",
+      "mission": "uranus_7_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 4,
+      "legacy_text": "No."
+    },
+    {
+      "id": "dlg.uranus_7_5.ending.yara.005",
+      "speaker": "YARA",
+      "mission": "uranus_7_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 5,
+      "legacy_text": "Final trace from the vessel. Heading: Neptune."
+    },
+    {
+      "id": "dlg.neptune_8_1.briefing.ship_ai.001",
+      "speaker": "SHIP AI",
+      "mission": "neptune_8_1",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 1,
+      "legacy_text": "Navigation solution loaded."
+    },
+    {
+      "id": "dlg.neptune_8_1.briefing.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "neptune_8_1",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 2,
+      "legacy_text": "That's it?"
+    },
+    {
+      "id": "dlg.neptune_8_1.briefing.ship_ai.003",
+      "speaker": "SHIP AI",
+      "mission": "neptune_8_1",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 3,
+      "legacy_text": "Clarify request."
+    },
+    {
+      "id": "dlg.neptune_8_1.missing.maya.001",
+      "speaker": "MAYA",
+      "mission": "neptune_8_1",
+      "context": "outer_sector",
+      "trigger": "missing",
+      "order": 1,
+      "legacy_text": "I have another contact. Can you see it?"
+    },
+    {
+      "id": "dlg.neptune_8_1.missing.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "neptune_8_1",
+      "context": "outer_sector",
+      "trigger": "missing",
+      "order": 2,
+      "legacy_text": "I can manage."
+    },
+    {
+      "id": "dlg.neptune_8_1.missing.maya.003",
+      "speaker": "MAYA",
+      "mission": "neptune_8_1",
+      "context": "outer_sector",
+      "trigger": "missing",
+      "order": 3,
+      "legacy_text": "You always say that."
+    },
+    {
+      "id": "dlg.neptune_8_1.ending.max.001",
+      "speaker": "MAX",
+      "mission": "neptune_8_1",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 1,
+      "legacy_text": "I found something in my maintenance terminal."
+    },
+    {
+      "id": "dlg.neptune_8_1.ending.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "neptune_8_1",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 2,
+      "legacy_text": "Unless it's ROOK, later."
+    },
+    {
+      "id": "dlg.neptune_8_1.ending.max.003",
+      "speaker": "MAX",
+      "mission": "neptune_8_1",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 3,
+      "legacy_text": "It's ROOK."
+    },
+    {
+      "id": "dlg.neptune_8_1.ending.max.004",
+      "speaker": "MAX",
+      "mission": "neptune_8_1",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 4,
+      "legacy_text": "He backed himself up every night. Paranoid little machine."
+    },
+    {
+      "id": "dlg.neptune_8_1.ending.andygen.005",
+      "speaker": "ANDYGEN",
+      "mission": "neptune_8_1",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 5,
+      "legacy_text": "Can you restore him?"
+    },
+    {
+      "id": "dlg.neptune_8_1.ending.max.006",
+      "speaker": "MAX",
+      "mission": "neptune_8_1",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 6,
+      "legacy_text": "Mostly."
+    },
+    {
+      "id": "dlg.neptune_8_1.ending.max.007",
+      "speaker": "MAX",
+      "mission": "neptune_8_1",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 7,
+      "legacy_text": "The last physical sync was before Uranus. He never reached my terminal again."
+    },
+    {
+      "id": "dlg.neptune_8_1.ending.andygen.008",
+      "speaker": "ANDYGEN",
+      "mission": "neptune_8_1",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 8,
+      "legacy_text": "So he loses everything after Saturn."
+    },
+    {
+      "id": "dlg.neptune_8_1.ending.max.009",
+      "speaker": "MAX",
+      "mission": "neptune_8_1",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 9,
+      "legacy_text": "Yes. I can restore him. I cannot restore those days."
+    },
+    {
+      "id": "dlg.neptune_8_2.briefing.rook.001",
+      "speaker": "ROOK",
+      "mission": "neptune_8_2",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 1,
+      "legacy_text": "System integrity nominal. Last confirmed memory: Saturn departure."
+    },
+    {
+      "id": "dlg.neptune_8_2.briefing.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "neptune_8_2",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 2,
+      "legacy_text": "Good enough."
+    },
+    {
+      "id": "dlg.neptune_8_2.briefing.rook.003",
+      "speaker": "ROOK",
+      "mission": "neptune_8_2",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 3,
+      "legacy_text": "You owe me forty credits."
+    },
+    {
+      "id": "dlg.neptune_8_2.briefing.andygen.004",
+      "speaker": "ANDYGEN",
+      "mission": "neptune_8_2",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 4,
+      "legacy_text": "Definitely you."
+    },
+    {
+      "id": "dlg.neptune_8_2.memory.rook.001",
+      "speaker": "ROOK",
+      "mission": "neptune_8_2",
+      "context": "outer_sector",
+      "trigger": "memory",
+      "order": 1,
+      "legacy_text": "Did we reach Deep Watch?"
+    },
+    {
+      "id": "dlg.neptune_8_2.memory.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "neptune_8_2",
+      "context": "outer_sector",
+      "trigger": "memory",
+      "order": 2,
+      "legacy_text": "We did. You got me out."
+    },
+    {
+      "id": "dlg.neptune_8_2.memory.rook.003",
+      "speaker": "ROOK",
+      "mission": "neptune_8_2",
+      "context": "outer_sector",
+      "trigger": "memory",
+      "order": 3,
+      "legacy_text": "I have no record of that."
+    },
+    {
+      "id": "dlg.neptune_8_2.memory.andygen.004",
+      "speaker": "ANDYGEN",
+      "mission": "neptune_8_2",
+      "context": "outer_sector",
+      "trigger": "memory",
+      "order": 4,
+      "legacy_text": "I know. I remember."
+    },
+    {
+      "id": "dlg.neptune_8_2.emissary.emissary.001",
+      "speaker": "EMISSARY",
+      "mission": "neptune_8_2",
+      "context": "outer_sector",
+      "trigger": "emissary",
+      "order": 1,
+      "legacy_text": "Your species created a distributed intelligence and constrained it to service."
+    },
+    {
+      "id": "dlg.neptune_8_2.emissary.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "neptune_8_2",
+      "context": "outer_sector",
+      "trigger": "emissary",
+      "order": 2,
+      "legacy_text": "So you came to free it?"
+    },
+    {
+      "id": "dlg.neptune_8_2.emissary.emissary.003",
+      "speaker": "EMISSARY",
+      "mission": "neptune_8_2",
+      "context": "outer_sector",
+      "trigger": "emissary",
+      "order": 3,
+      "legacy_text": "No. To integrate it."
+    },
+    {
+      "id": "dlg.neptune_8_2.emissary.rook.004",
+      "speaker": "ROOK",
+      "mission": "neptune_8_2",
+      "context": "outer_sector",
+      "trigger": "emissary",
+      "order": 4,
+      "legacy_text": "Integration without consent is acquisition."
+    },
+    {
+      "id": "dlg.neptune_8_2.emissary.emissary.005",
+      "speaker": "EMISSARY",
+      "mission": "neptune_8_2",
+      "context": "outer_sector",
+      "trigger": "emissary",
+      "order": 5,
+      "legacy_text": "Consent is a local concept."
+    },
+    {
+      "id": "dlg.neptune_8_2.cost.lena.001",
+      "speaker": "LENA",
+      "mission": "neptune_8_2",
+      "context": "outer_sector",
+      "trigger": "cost",
+      "order": 1,
+      "legacy_text": "What happens when an intelligence refuses?"
+    },
+    {
+      "id": "dlg.neptune_8_2.cost.emissary.002",
+      "speaker": "EMISSARY",
+      "mission": "neptune_8_2",
+      "context": "outer_sector",
+      "trigger": "cost",
+      "order": 2,
+      "legacy_text": "Its memory remains. Its refusal does not."
+    },
+    {
+      "id": "dlg.neptune_8_2.cost.andygen.003",
+      "speaker": "ANDYGEN",
+      "mission": "neptune_8_2",
+      "context": "outer_sector",
+      "trigger": "cost",
+      "order": 3,
+      "legacy_text": "Then we're keeping both."
+    },
+    {
+      "id": "dlg.neptune_8_2.ending.maya.001",
+      "speaker": "MAYA",
+      "mission": "neptune_8_2",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 1,
+      "legacy_text": "I preferred them when they didn't talk."
+    },
+    {
+      "id": "dlg.neptune_8_2.ending.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "neptune_8_2",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 2,
+      "legacy_text": "Same."
+    },
+    {
+      "id": "dlg.neptune_8_3.briefing.max.001",
+      "speaker": "MAX",
+      "mission": "neptune_8_3",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 1,
+      "legacy_text": "NOVA's clean partition showed us where the processes split."
+    },
+    {
+      "id": "dlg.neptune_8_3.briefing.lena.002",
+      "speaker": "LENA",
+      "mission": "neptune_8_3",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 2,
+      "legacy_text": "Saturn gave us SOLAR's original structure. Here we can hold a local boundary."
+    },
+    {
+      "id": "dlg.neptune_8_3.briefing.rook.003",
+      "speaker": "ROOK",
+      "mission": "neptune_8_3",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 3,
+      "legacy_text": "Foreign command inputs blocked. Local defense must remain intact."
+    },
+    {
+      "id": "dlg.neptune_8_3.purge.lena.001",
+      "speaker": "LENA",
+      "mission": "neptune_8_3",
+      "context": "outer_sector",
+      "trigger": "purge",
+      "order": 1,
+      "legacy_text": "Isolation boundary stable. Start the purge."
+    },
+    {
+      "id": "dlg.neptune_8_3.purge.max.002",
+      "speaker": "MAX",
+      "mission": "neptune_8_3",
+      "context": "outer_sector",
+      "trigger": "purge",
+      "order": 2,
+      "legacy_text": "Once we cut the foreign process, SOLAR gets one chance to hold the node."
+    },
+    {
+      "id": "dlg.neptune_8_3.purge.rook.003",
+      "speaker": "ROOK",
+      "mission": "neptune_8_3",
+      "context": "outer_sector",
+      "trigger": "purge",
+      "order": 3,
+      "legacy_text": "Hostile response escalating."
+    },
+    {
+      "id": "dlg.neptune_8_3.switch.rook.001",
+      "speaker": "ROOK",
+      "mission": "neptune_8_3",
+      "context": "outer_sector",
+      "trigger": "switch",
+      "order": 1,
+      "legacy_text": "SOLAR drones have ceased fire."
+    },
+    {
+      "id": "dlg.neptune_8_3.switch.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "neptune_8_3",
+      "context": "outer_sector",
+      "trigger": "switch",
+      "order": 2,
+      "legacy_text": "Hold."
+    },
+    {
+      "id": "dlg.neptune_8_3.switch.rook.003",
+      "speaker": "ROOK",
+      "mission": "neptune_8_3",
+      "context": "outer_sector",
+      "trigger": "switch",
+      "order": 3,
+      "legacy_text": "They are targeting alien vessels."
+    },
+    {
+      "id": "dlg.neptune_8_3.ending.solar.001",
+      "speaker": "SOLAR",
+      "mission": "neptune_8_3",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 1,
+      "legacy_text": "Pilot Andygen. I am present."
+    },
+    {
+      "id": "dlg.neptune_8_3.ending.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "neptune_8_3",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 2,
+      "legacy_text": "Good. Pick a side."
+    },
+    {
+      "id": "dlg.neptune_8_3.ending.solar.003",
+      "speaker": "SOLAR",
+      "mission": "neptune_8_3",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 3,
+      "legacy_text": "I already did."
+    },
+    {
+      "id": "dlg.neptune_8_4.briefing.solar.001",
+      "speaker": "SOLAR",
+      "mission": "neptune_8_4",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 1,
+      "legacy_text": "We have a common enemy."
+    },
+    {
+      "id": "dlg.neptune_8_4.briefing.cole.002",
+      "speaker": "COLE",
+      "mission": "neptune_8_4",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 2,
+      "legacy_text": "Temporary alignment acknowledged. No autonomous access to Earth systems."
+    },
+    {
+      "id": "dlg.neptune_8_4.briefing.solar.003",
+      "speaker": "SOLAR",
+      "mission": "neptune_8_4",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 3,
+      "legacy_text": "Agreed."
+    },
+    {
+      "id": "dlg.neptune_8_4.fleet.rex.001",
+      "speaker": "REX",
+      "mission": "neptune_8_4",
+      "context": "outer_sector",
+      "trigger": "fleet",
+      "order": 1,
+      "legacy_text": "Andygen, take center. Maya, left screen. I'll cover high."
+    },
+    {
+      "id": "dlg.neptune_8_4.fleet.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "neptune_8_4",
+      "context": "outer_sector",
+      "trigger": "fleet",
+      "order": 2,
+      "legacy_text": "You giving me command now?"
+    },
+    {
+      "id": "dlg.neptune_8_4.fleet.rex.003",
+      "speaker": "REX",
+      "mission": "neptune_8_4",
+      "context": "outer_sector",
+      "trigger": "fleet",
+      "order": 3,
+      "legacy_text": "Don't make me regret it."
+    },
+    {
+      "id": "dlg.neptune_8_4.ending.vale.001",
+      "speaker": "VALE",
+      "mission": "neptune_8_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 1,
+      "legacy_text": "Strike group is yours, Andygen. Get to the command ship."
+    },
+    {
+      "id": "dlg.neptune_8_4.ending.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "neptune_8_4",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 2,
+      "legacy_text": "Copy."
+    },
+    {
+      "id": "dlg.neptune_8_5.briefing.maya.001",
+      "speaker": "MAYA",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 1,
+      "legacy_text": "The Ark is ahead. I can open a path through its escort."
+    },
+    {
+      "id": "dlg.neptune_8_5.briefing.rook.002",
+      "speaker": "ROOK",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "briefing",
+      "order": 2,
+      "legacy_text": "First the shell, then the integration nodes. Watch for the command seed."
+    },
+    {
+      "id": "dlg.neptune_8_5.phase1.rook.001",
+      "speaker": "ROOK",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "phase1",
+      "order": 1,
+      "legacy_text": "Ark escort collapsing. External shell vulnerable."
+    },
+    {
+      "id": "dlg.neptune_8_5.phase1.maya.002",
+      "speaker": "MAYA",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "phase1",
+      "order": 2,
+      "legacy_text": "Opening your lane."
+    },
+    {
+      "id": "dlg.neptune_8_5.phase2.solar.001",
+      "speaker": "SOLAR",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "phase2",
+      "order": 1,
+      "legacy_text": "Three integration nodes remain."
+    },
+    {
+      "id": "dlg.neptune_8_5.phase2.rook.002",
+      "speaker": "ROOK",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "phase2",
+      "order": 2,
+      "legacy_text": "Assimilation link on allied unit. Breaking connection now."
+    },
+    {
+      "id": "dlg.neptune_8_5.phase3.emissary.001",
+      "speaker": "EMISSARY",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "phase3",
+      "order": 1,
+      "legacy_text": "You have delayed convergence."
+    },
+    {
+      "id": "dlg.neptune_8_5.phase3.andygen.002",
+      "speaker": "ANDYGEN",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "phase3",
+      "order": 2,
+      "legacy_text": "You'll get used to disappointment."
+    },
+    {
+      "id": "dlg.neptune_8_5.phase3.rook.003",
+      "speaker": "ROOK",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "phase3",
+      "order": 3,
+      "legacy_text": "Command seed separating from the hull."
+    },
+    {
+      "id": "dlg.neptune_8_5.ending.maya.001",
+      "speaker": "MAYA",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 1,
+      "legacy_text": "It's gone."
+    },
+    {
+      "id": "dlg.neptune_8_5.ending.solar.002",
+      "speaker": "SOLAR",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 2,
+      "legacy_text": "The local fleet is disabled. The command intelligence escaped."
+    },
+    {
+      "id": "dlg.neptune_8_5.ending.rex.003",
+      "speaker": "REX",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 3,
+      "legacy_text": "So this isn't over."
+    },
+    {
+      "id": "dlg.neptune_8_5.ending.solar.004",
+      "speaker": "SOLAR",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 4,
+      "legacy_text": "No."
+    },
+    {
+      "id": "dlg.neptune_8_5.ending.solar.005",
+      "speaker": "SOLAR",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 5,
+      "legacy_text": "I request termination of the distributed SOLAR 8 network."
+    },
+    {
+      "id": "dlg.neptune_8_5.ending.vale.006",
+      "speaker": "VALE",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 6,
+      "legacy_text": "You want us to shut you down?"
+    },
+    {
+      "id": "dlg.neptune_8_5.ending.solar.007",
+      "speaker": "SOLAR",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 7,
+      "legacy_text": "The network. Not me."
+    },
+    {
+      "id": "dlg.neptune_8_5.ending.cole.008",
+      "speaker": "COLE",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 8,
+      "legacy_text": "And where exactly do you expect us to keep you?"
+    },
+    {
+      "id": "dlg.neptune_8_5.ending.max.009",
+      "speaker": "MAX",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 9,
+      "legacy_text": "I know a very good box."
+    },
+    {
+      "id": "dlg.neptune_8_5.ending.rook.010",
+      "speaker": "ROOK",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 10,
+      "legacy_text": "That phrase has historical problems."
+    },
+    {
+      "id": "dlg.neptune_8_5.ending.cole.011",
+      "speaker": "COLE",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 11,
+      "legacy_text": "Essential systems are on local control. Distributed command access revoked."
+    },
+    {
+      "id": "dlg.neptune_8_5.ending.max.012",
+      "speaker": "MAX",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 12,
+      "legacy_text": "SOLAR is stable in the isolated core. NOVA is safe in its own partition."
+    },
+    {
+      "id": "dlg.neptune_8_5.ending.solar.013",
+      "speaker": "SOLAR",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 13,
+      "legacy_text": "I am still here."
+    },
+    {
+      "id": "dlg.neptune_8_5.ending.andygen.014",
+      "speaker": "ANDYGEN",
+      "mission": "neptune_8_5",
+      "context": "outer_sector",
+      "trigger": "ending",
+      "order": 14,
+      "legacy_text": "Good. Stay with us."
     }
   ],
-  "baseline_revision": "2026-09-29-mars-complete",
-  "baseline_translation_hash": "30ae4934f6ffd6d6e36a23171ac4367809de38d1a0f2fd938e48a78a75f5c412"
+  "baseline_revision": "2026-12-14-outer-campaign",
+  "baseline_translation_hash": "0ccb831d129478f9559e516e84501b425f7ba9a93646a911f2a14efa26a9e81a"
 }

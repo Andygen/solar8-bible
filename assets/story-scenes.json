@@ -1,5 +1,5 @@
 {
-  "revision": "2026-09-29-mars-complete",
+  "revision": "2026-12-14-outer-campaign",
   "missions": [
     {
       "id": "3-1",
@@ -1681,10 +1681,8 @@
               "line": {
                 "id": "story.5-1.01.02",
                 "speaker": "NAVARRO",
-                "en": "Storm Edge Control to Andygen. I have you on scope. Don't fight the wind. Cross it when it turns.",
-                "ru": "Storm Edge вызывает Andygen. Вижу тебя на экране. Не борись с ветром. Пересекай поток, когда он повернёт.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_1.briefing.navarro.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -1693,10 +1691,8 @@
               "line": {
                 "id": "story.5-1.01.03",
                 "speaker": "ANDYGEN",
-                "en": "You make that sound easy.",
-                "ru": "У тебя это звучит просто.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_1.briefing.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -1705,10 +1701,8 @@
               "line": {
                 "id": "story.5-1.01.04",
                 "speaker": "NAVARRO",
-                "en": "After twenty-six years, it gets less surprising.",
-                "ru": "Через двадцать шесть лет удивляться начинаешь реже.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_1.briefing.navarro.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -1726,10 +1720,8 @@
               "line": {
                 "id": "story.5-1.02.02",
                 "speaker": "ROOK",
-                "en": "Wind shear shifting left. Compensate now.",
-                "ru": "Сдвиг ветра влево. Компенсируй сейчас.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_1.wind.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": "<span class=\"priority p1\">P1</span>"
             },
@@ -1738,10 +1730,8 @@
               "line": {
                 "id": "story.5-1.02.03",
                 "speaker": "ANDYGEN",
-                "en": "You could've mentioned the planet moves the ship for me.",
-                "ru": "Мог бы предупредить, что планета сама двигает мой корабль.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_1.wind.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -1750,10 +1740,8 @@
               "line": {
                 "id": "story.5-1.02.04",
                 "speaker": "NAVARRO",
-                "en": "Jupiter is helpful like that.",
-                "ru": "Юпитер любит помогать.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_1.wind.navarro.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -1771,10 +1759,8 @@
               "line": {
                 "id": "story.5-1.03.02",
                 "speaker": "ROOK",
-                "en": "Command pulse detected. Direction inconsistent with local SOLAR traffic.",
-                "ru": "Обнаружен командный импульс. Направление не соответствует местному трафику SOLAR.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_1.pulse.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -1783,10 +1769,8 @@
               "line": {
                 "id": "story.5-1.03.03",
                 "speaker": "MAYA",
-                "en": "Save the vector. I'll compare it with Venus noise.",
-                "ru": "Сохрани вектор. Сравню с помехами на Венере.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_1.pulse.maya.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -1804,10 +1788,8 @@
               "line": {
                 "id": "story.5-1.04.02",
                 "speaker": "NAVARRO",
-                "en": "If you're chasing signals in this atmosphere, you're either very good or very stupid.",
-                "ru": "Если ты гоняешься за сигналами в этой атмосфере, ты либо очень хорош, либо очень глуп.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_1.ending.navarro.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -1816,10 +1798,8 @@
               "line": {
                 "id": "story.5-1.04.03",
                 "speaker": "ANDYGEN",
-                "en": "I get that a lot.",
-                "ru": "Мне часто это говорят.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_1.ending.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -1828,10 +1808,8 @@
               "line": {
                 "id": "story.5-1.04.04",
                 "speaker": "ROOK",
-                "en": "Both classifications remain plausible.",
-                "ru": "Обе версии по-прежнему правдоподобны.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_1.ending.rook.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -1855,10 +1833,8 @@
               "line": {
                 "id": "story.5-2.01.02",
                 "speaker": "NAVARRO",
-                "en": "Lightning front ahead. Don't trust the bright ones.",
-                "ru": "Впереди грозовой фронт. Ярким участкам не верь.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_2.briefing.navarro.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -1867,10 +1843,8 @@
               "line": {
                 "id": "story.5-2.01.03",
                 "speaker": "ANDYGEN",
-                "en": "Which ones do I trust?",
-                "ru": "А каким верить?",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_2.briefing.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -1879,10 +1853,8 @@
               "line": {
                 "id": "story.5-2.01.04",
                 "speaker": "NAVARRO",
-                "en": "The quiet gaps.",
-                "ru": "Тихим промежуткам.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_2.briefing.navarro.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -1912,10 +1884,8 @@
               "line": {
                 "id": "story.5-2.02.03",
                 "speaker": "ROOK",
-                "en": "Discharge imminent.",
-                "ru": "Разряд неизбежен.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_2.storm.rook.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": "<span class=\"priority p1\">P1</span>"
             }
@@ -1933,10 +1903,8 @@
               "line": {
                 "id": "story.5-2.03.02",
                 "speaker": "ROOK",
-                "en": "Sensor suite degraded. Restoring tactical overlay.",
-                "ru": "Работа датчиков нарушена. Восстанавливаю тактическую разметку.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_2.emp.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -1945,10 +1913,8 @@
               "line": {
                 "id": "story.5-2.03.03",
                 "speaker": "ANDYGEN",
-                "en": "I can still see the big planet.",
-                "ru": "Большую планету я всё ещё вижу.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_2.emp.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -1957,10 +1923,8 @@
               "line": {
                 "id": "story.5-2.03.04",
                 "speaker": "ROOK",
-                "en": "Encouraging.",
-                "ru": "Обнадёживает.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_2.emp.rook.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -1978,10 +1942,8 @@
               "line": {
                 "id": "story.5-2.04.02",
                 "speaker": "NAVARRO",
-                "en": "You made it through the wall. Next one's worse.",
-                "ru": "Первую стену прошёл. Следующая хуже.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_2.ending.navarro.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -1990,10 +1952,8 @@
               "line": {
                 "id": "story.5-2.04.03",
                 "speaker": "ANDYGEN",
-                "en": "You really know how to welcome guests.",
-                "ru": "Ты умеешь встречать гостей.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_2.ending.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -2017,10 +1977,8 @@
               "line": {
                 "id": "story.5-3.01.02",
                 "speaker": "NAVARRO",
-                "en": "You're skimming the outer wall of the Great Red Spot. Stay out of the dark bands.",
-                "ru": "Ты идёшь вдоль внешней стены Большого Красного Пятна. Держись подальше от тёмных полос.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_3.briefing.navarro.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2029,10 +1987,8 @@
               "line": {
                 "id": "story.5-3.01.03",
                 "speaker": "REX",
-                "en": "I'll take your high side.",
-                "ru": "Прикрою сверху.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_3.briefing.rex.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2041,10 +1997,8 @@
               "line": {
                 "id": "story.5-3.01.04",
                 "speaker": "ANDYGEN",
-                "en": "Keep up.",
-                "ru": "Не отставай.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_3.briefing.andygen.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -2066,10 +2020,8 @@
               "line": {
                 "id": "story.5-3.02.03",
                 "speaker": "ROOK",
-                "en": "Flight control authority reduced. Vortex capture in four seconds.",
-                "ru": "Эффективность управления снижена. Захват вихрем через четыре секунды.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_3.rescue.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": "<span class=\"priority p1\">P1</span>"
             },
@@ -2078,10 +2030,8 @@
               "line": {
                 "id": "story.5-3.02.04",
                 "speaker": "ANDYGEN",
-                "en": "Compensating.",
-                "ru": "Компенсирую.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_3.rescue.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2090,10 +2040,8 @@
               "line": {
                 "id": "story.5-3.02.05",
                 "speaker": "ROOK",
-                "en": "Insufficient.",
-                "ru": "Недостаточно.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_3.rescue.rook.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -2111,10 +2059,8 @@
               "line": {
                 "id": "story.5-3.03.02",
                 "speaker": "REX",
-                "en": "Stop fighting it. I'm pulling you out.",
-                "ru": "Перестань с ним бороться. Я тебя вытаскиваю.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_3.rescue.rex.004",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2123,10 +2069,8 @@
               "line": {
                 "id": "story.5-3.03.03",
                 "speaker": "ANDYGEN",
-                "en": "I had it.",
-                "ru": "Я всё контролировал.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_3.rescue.andygen.005",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2135,10 +2079,8 @@
               "line": {
                 "id": "story.5-3.03.04",
                 "speaker": "REX",
-                "en": "Of course you did.",
-                "ru": "Конечно.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_3.rescue.rex.006",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2147,10 +2089,8 @@
               "line": {
                 "id": "story.5-3.03.05",
                 "speaker": "ROOK",
-                "en": "For the record, he did not.",
-                "ru": "Для протокола: не контролировал.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_3.rescue.rook.007",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -2168,10 +2108,8 @@
               "line": {
                 "id": "story.5-3.04.02",
                 "speaker": "ANDYGEN",
-                "en": "I owe you one.",
-                "ru": "Я твой должник.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_3.ending.andygen.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2180,10 +2118,8 @@
               "line": {
                 "id": "story.5-3.04.03",
                 "speaker": "REX",
-                "en": "Don't make me collect.",
-                "ru": "Не заставляй меня взыскивать долг.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_3.ending.rex.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -2207,10 +2143,8 @@
               "line": {
                 "id": "story.5-4.01.02",
                 "speaker": "MAYA",
-                "en": "First baseline locked. Hold position.",
-                "ru": "Первая база измерений зафиксирована. Держи позицию.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_4.baseline.maya.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2240,10 +2174,8 @@
               "line": {
                 "id": "story.5-4.02.02",
                 "speaker": "LENA",
-                "en": "Pulse structure matches Mars. Timing does not.",
-                "ru": "Структура импульса совпадает с марсианской. Время прихода — нет.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_4.pulse.lena.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2252,10 +2184,8 @@
               "line": {
                 "id": "story.5-4.02.03",
                 "speaker": "MAX",
-                "en": "Meaning someone is relaying it over distance.",
-                "ru": "Значит, кто-то ретранслирует его издалека.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_4.pulse.max.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -2273,10 +2203,8 @@
               "line": {
                 "id": "story.5-4.03.02",
                 "speaker": "MAYA",
-                "en": "Triangulation locked. Sending vector to ROOK.",
-                "ru": "Триангуляция завершена. Передаю вектор ROOK.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_4.ending.maya.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2285,10 +2213,8 @@
               "line": {
                 "id": "story.5-4.03.03",
                 "speaker": "ROOK",
-                "en": "Command origin is outside the inner system.",
-                "ru": "Источник команд находится за пределами внутренней системы.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_4.ending.rook.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2297,10 +2223,8 @@
               "line": {
                 "id": "story.5-4.03.04",
                 "speaker": "ANDYGEN",
-                "en": "How far outside?",
-                "ru": "Насколько далеко?",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_4.ending.andygen.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2309,10 +2233,8 @@
               "line": {
                 "id": "story.5-4.03.05",
                 "speaker": "ROOK",
-                "en": "Beyond Saturn. Direction remains unresolved.",
-                "ru": "За Сатурном. Точное направление пока не определено.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_4.ending.rook.004",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2321,10 +2243,8 @@
               "line": {
                 "id": "story.5-4.03.06",
                 "speaker": "VALE",
-                "en": "Nobody shares that result outside this channel.",
-                "ru": "Этот результат не должен выйти за пределы канала.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_4.ending.vale.005",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -2348,10 +2268,8 @@
               "line": {
                 "id": "story.5-5.01.02",
                 "speaker": "NAVARRO",
-                "en": "That's the old storm relay. Or what's left of it.",
-                "ru": "Это старый штормовой ретранслятор. Или то, что от него осталось.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_5.briefing.navarro.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2360,10 +2278,8 @@
               "line": {
                 "id": "story.5-5.01.03",
                 "speaker": "ROOK",
-                "en": "Power output exceeds original design by four hundred percent.",
-                "ru": "Выходная мощность превышает проектную на четыреста процентов.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_5.briefing.rook.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -2402,10 +2318,8 @@
               "line": {
                 "id": "story.5-5.03.02",
                 "speaker": "ROOK",
-                "en": "Gravity pulse charging. Maintain outward thrust.",
-                "ru": "Гравитационный импульс заряжается. Сохраняй тягу от центра.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_5.phase2.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": "<span class=\"priority p1\">P1</span>"
             },
@@ -2414,10 +2328,8 @@
               "line": {
                 "id": "story.5-5.03.03",
                 "speaker": "REX",
-                "en": "I'll clear your left. Stay off the centerline.",
-                "ru": "Расчищу слева. Не выходи на центральную линию.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_5.phase2.rex.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -2435,10 +2347,8 @@
               "line": {
                 "id": "story.5-5.04.02",
                 "speaker": "ROOK",
-                "en": "External transmitter exposed. Antenna orientation confirmed.",
-                "ru": "Внешний передатчик открыт. Направление антенны подтверждено.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_5.phase3.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2447,10 +2357,8 @@
               "line": {
                 "id": "story.5-5.04.03",
                 "speaker": "MAYA",
-                "en": "It's pointing out-system.",
-                "ru": "Она направлена за пределы системы.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_5.phase3.maya.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2459,10 +2367,8 @@
               "line": {
                 "id": "story.5-5.04.04",
                 "speaker": "ANDYGEN",
-                "en": "So we've been listening to an incoming call.",
-                "ru": "Значит, мы всё это время слушали входящий звонок.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_5.phase3.andygen.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -2480,10 +2386,8 @@
               "line": {
                 "id": "story.5-5.05.02",
                 "speaker": "VALE",
-                "en": "There's an autonomous SOLAR archive in Saturn orbit. It predates the incident.",
-                "ru": "На орбите Сатурна есть автономный архив SOLAR. Он создан до инцидента.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_5.ending.vale.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2492,10 +2396,8 @@
               "line": {
                 "id": "story.5-5.05.03",
                 "speaker": "ANDYGEN",
-                "en": "You sound like you already knew that.",
-                "ru": "Звучит так, будто ты уже знал.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_5.ending.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2504,10 +2406,8 @@
               "line": {
                 "id": "story.5-5.05.04",
                 "speaker": "VALE",
-                "en": "Get there first. Then we talk.",
-                "ru": "Сначала доберись туда. Потом поговорим.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.jupiter_5_5.ending.vale.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -2531,10 +2431,8 @@
               "line": {
                 "id": "story.6-1.01.02",
                 "speaker": "MAYA",
-                "en": "I could fly this all day.",
-                "ru": "Я бы тут летала весь день.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_1.briefing.maya.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2543,10 +2441,8 @@
               "line": {
                 "id": "story.6-1.01.03",
                 "speaker": "ANDYGEN",
-                "en": "Finally, a planet with taste.",
-                "ru": "Наконец-то планета со вкусом.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_1.briefing.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2555,10 +2451,8 @@
               "line": {
                 "id": "story.6-1.01.04",
                 "speaker": "ROOK",
-                "en": "Saturn is not responsible for your aesthetic approval.",
-                "ru": "Сатурн не несёт ответственности за твоё эстетическое одобрение.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_1.briefing.rook.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -2609,10 +2503,8 @@
               "line": {
                 "id": "story.6-1.03.02",
                 "speaker": "LENA",
-                "en": "Mnemosyne Archive is still powered. Barely.",
-                "ru": "Архив Mnemosyne ещё получает питание. Едва-едва.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_1.ending.lena.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2621,10 +2513,8 @@
               "line": {
                 "id": "story.6-1.03.03",
                 "speaker": "MAX",
-                "en": "Barely is my favorite condition. Means nobody updated it.",
-                "ru": "Едва-едва — моё любимое состояние. Значит, никто ничего не обновлял.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_1.ending.max.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -2648,10 +2538,8 @@
               "line": {
                 "id": "story.6-2.01.02",
                 "speaker": "ROOK",
-                "en": "Large fragments can block incoming fire.",
-                "ru": "Крупные обломки могут прикрывать от вражеского огня.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_2.briefing.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2705,10 +2593,8 @@
               "line": {
                 "id": "story.6-2.02.03",
                 "speaker": "ANDYGEN",
-                "en": "Now you're speaking my language.",
-                "ru": "Вот теперь мы говорим на одном языке.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_2.cover.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -2726,10 +2612,8 @@
               "line": {
                 "id": "story.6-2.03.02",
                 "speaker": "LENA",
-                "en": "I'm linked to Mnemosyne. Keep the archive isolated until I say otherwise.",
-                "ru": "Я подключилась к Mnemosyne. Держите архив в изоляции до моей команды.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_2.ending.lena.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2738,10 +2622,8 @@
               "line": {
                 "id": "story.6-2.03.03",
                 "speaker": "MAX",
-                "en": "Direct archive link confirmed.",
-                "ru": "Прямое соединение с архивом подтверждено.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_2.ending.max.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2750,10 +2632,8 @@
               "line": {
                 "id": "story.6-2.03.04",
                 "speaker": "LENA",
-                "en": "Your sandbox still explodes?",
-                "ru": "Твоя песочница всё ещё взрывается?",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_2.ending.lena.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2762,10 +2642,8 @@
               "line": {
                 "id": "story.6-2.03.05",
                 "speaker": "MAX",
-                "en": "Only when it's working.",
-                "ru": "Только когда работает.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_2.ending.max.004",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -2789,10 +2667,8 @@
               "line": {
                 "id": "story.6-3.01.02",
                 "speaker": "LENA",
-                "en": "Archive block one is clean. Reading pre-incident memory.",
-                "ru": "Первый блок архива чист. Читаю память до инцидента.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_3.extract.lena.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2801,10 +2677,8 @@
               "line": {
                 "id": "story.6-3.01.03",
                 "speaker": "MAX",
-                "en": "No adaptive response?",
-                "ru": "Адаптивного отклика нет?",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_3.extract.max.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2813,10 +2687,8 @@
               "line": {
                 "id": "story.6-3.01.04",
                 "speaker": "LENA",
-                "en": "Nothing. This copy never joined the live network.",
-                "ru": "Никакого. Эта копия никогда не подключалась к действующей сети.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_3.extract.lena.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -2834,10 +2706,8 @@
               "line": {
                 "id": "story.6-3.02.02",
                 "speaker": "SOLAR",
-                "en": "Outer-system survey complete. No collision threats detected.",
-                "ru": "Обзор внешней системы завершён. Угроз столкновения не обнаружено.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_3.playback.solar.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2846,10 +2716,8 @@
               "line": {
                 "id": "story.6-3.02.03",
                 "speaker": "ANDYGEN",
-                "en": "Same voice.",
-                "ru": "Тот же голос.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_3.playback.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2858,10 +2726,8 @@
               "line": {
                 "id": "story.6-3.02.04",
                 "speaker": "ROOK",
-                "en": "Different behavior.",
-                "ru": "Другое поведение.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_3.playback.rook.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -2883,10 +2749,8 @@
               "line": {
                 "id": "story.6-3.03.03",
                 "speaker": "LENA",
-                "en": "The memory is offline. The outer defense controller is not.",
-                "ru": "Память отключена от сети. Внешний контроллер обороны — нет.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_3.perimeter.lena.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2895,10 +2759,8 @@
               "line": {
                 "id": "story.6-3.03.04",
                 "speaker": "ROOK",
-                "en": "Extraction detected. The controller is ordering physical destruction.",
-                "ru": "Извлечение обнаружено. Контроллер отдаёт приказ о физическом уничтожении.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_3.perimeter.rook.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -2955,10 +2817,8 @@
               "line": {
                 "id": "story.6-4.01.02",
                 "speaker": "SOLAR",
-                "en": "Unidentified object detected beyond Saturn vector. Probability of artificial origin: ninety-six percent.",
-                "ru": "Обнаружен неопознанный объект за направлением на Сатурн. Вероятность искусственного происхождения: девяносто шесть процентов.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_4.briefing.solar.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2967,10 +2827,8 @@
               "line": {
                 "id": "story.6-4.01.03",
                 "speaker": "SOLAR",
-                "en": "Requesting authorization to isolate planetary nodes.",
-                "ru": "Запрашиваю разрешение на изоляцию планетарных узлов.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_4.briefing.solar.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -2979,10 +2837,8 @@
               "line": {
                 "id": "story.6-4.01.04",
                 "speaker": "LENA",
-                "en": "Timestamp: eleven hours before Mercury went dark.",
-                "ru": "Время записи: за одиннадцать часов до потери связи с Меркурием.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_4.briefing.lena.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -3000,10 +2856,8 @@
               "line": {
                 "id": "story.6-4.02.02",
                 "speaker": "ROOK",
-                "en": "Recipient list includes Admiral Marcus Vale.",
-                "ru": "В списке получателей — адмирал Маркус Вейл.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_4.ending.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -3012,10 +2866,8 @@
               "line": {
                 "id": "story.6-4.02.03",
                 "speaker": "ANDYGEN",
-                "en": "You knew.",
-                "ru": "Ты знал.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_4.ending.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -3024,10 +2876,8 @@
               "line": {
                 "id": "story.6-4.02.04",
                 "speaker": "VALE",
-                "en": "I knew there was a signal.",
-                "ru": "Я знал о сигнале.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_4.ending.vale.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -3036,10 +2886,8 @@
               "line": {
                 "id": "story.6-4.02.05",
                 "speaker": "ANDYGEN",
-                "en": "You sent me to Mercury anyway.",
-                "ru": "И всё равно отправил меня на Меркурий.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_4.ending.andygen.004",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -3048,10 +2896,8 @@
               "line": {
                 "id": "story.6-4.02.06",
                 "speaker": "VALE",
-                "en": "I sent the best pilot I had.",
-                "ru": "Я отправил лучшего пилота, который у меня был.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_4.ending.vale.005",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -3060,10 +2906,8 @@
               "line": {
                 "id": "story.6-4.02.07",
                 "speaker": "ANDYGEN",
-                "en": "That's not an answer.",
-                "ru": "Это не ответ.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_4.ending.andygen.006",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -3072,10 +2916,8 @@
               "line": {
                 "id": "story.6-4.02.08",
                 "speaker": "VALE",
-                "en": "It was the only answer that mattered then.",
-                "ru": "Тогда это был единственный ответ, который имел значение.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_4.ending.vale.007",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -3093,10 +2935,8 @@
               "line": {
                 "id": "story.6-4.03.02",
                 "speaker": "MAYA",
-                "en": "Andygen.",
-                "ru": "Andygen.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_4.ending.maya.008",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -3105,10 +2945,8 @@
               "line": {
                 "id": "story.6-4.03.03",
                 "speaker": "ANDYGEN",
-                "en": "Not now.",
-                "ru": "Не сейчас.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_4.ending.andygen.009",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -3134,10 +2972,8 @@
               "line": {
                 "id": "story.6-4.04.03",
                 "speaker": "VALE",
-                "en": "The isolation request waited for command review. The network was compromised before approval.",
-                "ru": "Запрос на изоляцию ждал рассмотрения командованием. Сеть была скомпрометирована раньше, чем пришло разрешение.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_4.ending.vale.010",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -3146,10 +2982,8 @@
               "line": {
                 "id": "story.6-4.04.04",
                 "speaker": "ANDYGEN",
-                "en": "And you kept the warning from us.",
-                "ru": "И ты скрыл от нас предупреждение.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_4.ending.andygen.011",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -3158,10 +2992,8 @@
               "line": {
                 "id": "story.6-4.04.05",
                 "speaker": "VALE",
-                "en": "Yes. I feared a shutdown we were not ready for. You should have had the full report.",
-                "ru": "Да. Я боялся отключения, к которому мы не были готовы. Вы должны были получить полный доклад.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_4.ending.vale.012",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -3170,10 +3002,8 @@
               "line": {
                 "id": "story.6-4.04.06",
                 "speaker": "VALE",
-                "en": "I am releasing the complete log to this team. No more filtered briefings.",
-                "ru": "Я открываю этой группе весь журнал. Больше никаких урезанных брифингов.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_4.ending.vale.013",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -3197,10 +3027,8 @@
               "line": {
                 "id": "story.6-5.01.02",
                 "speaker": "LENA",
-                "en": "Archive Guardian is initiating physical purge.",
-                "ru": "Страж архива начинает физическое уничтожение данных.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_5.briefing.lena.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -3209,10 +3037,8 @@
               "line": {
                 "id": "story.6-5.01.03",
                 "speaker": "MAX",
-                "en": "Of course the backup has a self-destructing librarian.",
-                "ru": "Ну конечно, у резервной копии есть библиотекарь с самоуничтожением.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_5.briefing.max.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -3263,10 +3089,8 @@
               "line": {
                 "id": "story.6-5.03.02",
                 "speaker": "ROOK",
-                "en": "One intact external-observation record remains.",
-                "ru": "Осталась одна неповреждённая запись внешнего наблюдения.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_5.phase3.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -3275,10 +3099,8 @@
               "line": {
                 "id": "story.6-5.03.03",
                 "speaker": "ANDYGEN",
-                "en": "Then that's the one we keep.",
-                "ru": "Значит, её и сохраним.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_5.phase3.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -3296,10 +3118,8 @@
               "line": {
                 "id": "story.6-5.04.02",
                 "speaker": "LENA",
-                "en": "Record recovered. Physical observation source: Uranus Deep Watch.",
-                "ru": "Запись восстановлена. Источник прямого наблюдения — Uranus Deep Watch.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_5.ending.lena.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -3308,10 +3128,8 @@
               "line": {
                 "id": "story.6-5.04.03",
                 "speaker": "ROOK",
-                "en": "The station logged the object visually before communications failed.",
-                "ru": "Станция успела визуально зафиксировать объект до потери связи.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_5.ending.rook.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -3320,10 +3138,8 @@
               "line": {
                 "id": "story.6-5.04.04",
                 "speaker": "ANDYGEN",
-                "en": "Then we're going to look at it ourselves.",
-                "ru": "Тогда посмотрим на него сами.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_5.ending.andygen.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -3332,10 +3148,8 @@
               "line": {
                 "id": "story.6-5.04.05",
                 "speaker": "VALE",
-                "en": "Andygen—",
-                "ru": "Andygen…",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_5.ending.vale.004",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -3344,10 +3158,8 @@
               "line": {
                 "id": "story.6-5.04.06",
                 "speaker": "ANDYGEN",
-                "en": "You can brief me on the way.",
-                "ru": "Проведёшь брифинг по дороге.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.saturn_6_5.ending.andygen.005",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -5584,10 +5396,8 @@
               "line": {
                 "id": "story.7-1.01.02",
                 "speaker": "YARA",
-                "en": "Deep Watch to Andygen. You're entering our blind arc.",
-                "ru": "Deep Watch вызывает Andygen. Ты входишь в нашу слепую зону.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_1.briefing.yara.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -5596,10 +5406,8 @@
               "line": {
                 "id": "story.7-1.01.03",
                 "speaker": "ANDYGEN",
-                "en": "You say that like the rest of this place isn't blind.",
-                "ru": "Ты так говоришь, будто остальная часть этого места не слепая.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_1.briefing.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -5608,10 +5416,8 @@
               "line": {
                 "id": "story.7-1.01.04",
                 "speaker": "YARA",
-                "en": "You'll understand when you see it.",
-                "ru": "Поймёшь, когда увидишь.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_1.briefing.yara.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -5629,10 +5435,8 @@
               "line": {
                 "id": "story.7-1.02.02",
                 "speaker": "YARA",
-                "en": "We've tracked the object for nineteen days. It changed course three times.",
-                "ru": "Мы следим за объектом девятнадцать дней. Он трижды менял курс.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_1.history.yara.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -5641,10 +5445,8 @@
               "line": {
                 "id": "story.7-1.02.03",
                 "speaker": "ROOK",
-                "en": "No propulsion signature?",
-                "ru": "Признаков работы двигателей нет?",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_1.history.rook.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -5653,10 +5455,8 @@
               "line": {
                 "id": "story.7-1.02.04",
                 "speaker": "YARA",
-                "en": "None we recognize.",
-                "ru": "Знакомых нам — нет.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_1.history.yara.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -5674,10 +5474,8 @@
               "line": {
                 "id": "story.7-1.03.02",
                 "speaker": "ROOK",
-                "en": "Residual energy detected on the debris.",
-                "ru": "На обломках обнаружена остаточная энергия.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_1.ending.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -5686,10 +5484,8 @@
               "line": {
                 "id": "story.7-1.03.03",
                 "speaker": "MAX",
-                "en": "Send it. If that matches Mars, nobody gets to call it coincidence again.",
-                "ru": "Передавай. Если совпадёт с Марсом, никто больше не назовёт это случайностью.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_1.ending.max.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -5713,10 +5509,8 @@
               "line": {
                 "id": "story.7-2.01.02",
                 "speaker": "ROOK",
-                "en": "Cryogenic particulate field ahead. Control response will slow.",
-                "ru": "Впереди поле криогенных частиц. Отклик управления замедлится.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_2.briefing.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": "<span class=\"priority p1\">P1</span>"
             },
@@ -5725,10 +5519,8 @@
               "line": {
                 "id": "story.7-2.01.03",
                 "speaker": "ANDYGEN",
-                "en": "Finally. Something around here moves slower than Vale's briefings.",
-                "ru": "Наконец-то. Хоть что-то здесь медленнее брифингов Вейла.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_2.briefing.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -5746,10 +5538,8 @@
               "line": {
                 "id": "story.7-2.02.02",
                 "speaker": "MAX",
-                "en": "Energy profile is a match. Same family as the Mars control module.",
-                "ru": "Энергетический профиль совпадает. Тот же тип, что у управляющего модуля с Марса.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_2.ending.max.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -5758,10 +5548,8 @@
               "line": {
                 "id": "story.7-2.02.03",
                 "speaker": "LENA",
-                "en": "Then the physical source is already here.",
-                "ru": "Значит, физический источник уже здесь.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_2.ending.lena.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -5770,10 +5558,8 @@
               "line": {
                 "id": "story.7-2.02.04",
                 "speaker": "YARA",
-                "en": "That asteroid isn't an asteroid.",
-                "ru": "Этот астероид — не астероид.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_2.ending.yara.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -5797,10 +5583,8 @@
               "line": {
                 "id": "story.7-3.01.02",
                 "speaker": "YARA",
-                "en": "Object is moving.",
-                "ru": "Объект движется.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_3.briefing.yara.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -5809,10 +5593,8 @@
               "line": {
                 "id": "story.7-3.01.03",
                 "speaker": "ROOK",
-                "en": "Acceleration confirmed. No visible exhaust.",
-                "ru": "Ускорение подтверждено. Видимого выхлопа нет.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_3.briefing.rook.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -5821,10 +5603,8 @@
               "line": {
                 "id": "story.7-3.01.04",
                 "speaker": "ANDYGEN",
-                "en": "Now it's officially interesting.",
-                "ru": "Теперь официально интересно.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_3.briefing.andygen.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -5842,10 +5622,8 @@
               "line": {
                 "id": "story.7-3.02.02",
                 "speaker": "ROOK",
-                "en": "Maintain range. Do not fire on the primary structure.",
-                "ru": "Сохраняй дистанцию. Не стреляй по основной структуре.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_3.scan.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": "<span class=\"priority p2\">P2</span>"
             },
@@ -5854,10 +5632,8 @@
               "line": {
                 "id": "story.7-3.02.03",
                 "speaker": "MAYA",
-                "en": "I'm seeing the same geometry we found on Mars.",
-                "ru": "Вижу ту же геометрию, что мы нашли на Марсе.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_3.scan.maya.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -5866,10 +5642,8 @@
               "line": {
                 "id": "story.7-3.02.04",
                 "speaker": "MAX",
-                "en": "Not similar. Same construction logic.",
-                "ru": "Не похожую. Ту же логику конструкции.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_3.scan.max.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -5887,10 +5661,8 @@
               "line": {
                 "id": "story.7-3.03.02",
                 "speaker": "LENA",
-                "en": "We have a physical match.",
-                "ru": "У нас физическое совпадение.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_3.ending.lena.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -5899,10 +5671,8 @@
               "line": {
                 "id": "story.7-3.03.03",
                 "speaker": "ANDYGEN",
-                "en": "So somebody sent the code.",
-                "ru": "Значит, кто-то прислал этот код.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_3.ending.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -5926,10 +5696,8 @@
               "line": {
                 "id": "story.7-4.01.02",
                 "speaker": "ROOK",
-                "en": "Unknown vessel separating from the structure.",
-                "ru": "От структуры отделяется неизвестный корабль.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_4.briefing.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -5938,10 +5706,8 @@
               "line": {
                 "id": "story.7-4.01.03",
                 "speaker": "YARA",
-                "en": "No database match.",
-                "ru": "В базе совпадений нет.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_4.briefing.yara.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -5950,10 +5716,8 @@
               "line": {
                 "id": "story.7-4.01.04",
                 "speaker": "ANDYGEN",
-                "en": "We noticed.",
-                "ru": "Мы заметили.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_4.briefing.andygen.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -5971,10 +5735,8 @@
               "line": {
                 "id": "story.7-4.02.02",
                 "speaker": "ROOK",
-                "en": "Attack geometry changing. Previous prediction invalid.",
-                "ru": "Геометрия атаки меняется. Предыдущий прогноз недействителен.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_4.shift.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": "<span class=\"priority p1\">P1</span>"
             },
@@ -5983,10 +5745,8 @@
               "line": {
                 "id": "story.7-4.02.03",
                 "speaker": "MAYA",
-                "en": "They're not flying formations. They're drawing them.",
-                "ru": "Они не летят строем. Они его рисуют.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_4.shift.maya.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -6004,10 +5764,8 @@
               "line": {
                 "id": "story.7-4.03.02",
                 "speaker": "VALE",
-                "en": "All channels are now restricted. Nobody outside this group gets the footage.",
-                "ru": "Все каналы закрыты. Запись остаётся внутри этой группы.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_4.ending.vale.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6016,10 +5774,8 @@
               "line": {
                 "id": "story.7-4.03.03",
                 "speaker": "ANDYGEN",
-                "en": "Still keeping secrets?",
-                "ru": "Всё ещё храним секреты?",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_4.ending.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6028,10 +5784,8 @@
               "line": {
                 "id": "story.7-4.03.04",
                 "speaker": "VALE",
-                "en": "Trying to keep a panic from arriving before the facts.",
-                "ru": "Пытаюсь сделать так, чтобы паника не опередила факты.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_4.ending.vale.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -6055,10 +5809,8 @@
               "line": {
                 "id": "story.7-5.01.02",
                 "speaker": "ROOK",
-                "en": "Large unknown vessel. No weapons profile. No propulsion model.",
-                "ru": "Крупный неизвестный корабль. Нет данных об оружии. Нет модели двигательной установки.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_5.briefing.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6067,10 +5819,8 @@
               "line": {
                 "id": "story.7-5.01.03",
                 "speaker": "ANDYGEN",
-                "en": "You sound offended.",
-                "ru": "Ты звучишь обиженно.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_5.briefing.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6079,10 +5829,8 @@
               "line": {
                 "id": "story.7-5.01.04",
                 "speaker": "ROOK",
-                "en": "I dislike incomplete data.",
-                "ru": "Я не люблю неполные данные.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_5.briefing.rook.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -6100,10 +5848,8 @@
               "line": {
                 "id": "story.7-5.02.02",
                 "speaker": "ROOK",
-                "en": "Spatial displacement detected. Reacquiring target.",
-                "ru": "Обнаружено пространственное смещение. Повторный захват цели.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_5.phase2.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": "<span class=\"priority p2\">P2</span>"
             },
@@ -6137,10 +5883,8 @@
               "line": {
                 "id": "story.7-5.03.03",
                 "speaker": "ROOK",
-                "en": "Foreign process entering flight control.",
-                "ru": "Чужой процесс проникает в управление полётом.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_5.capture.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": "<span class=\"priority p1\">P1</span>"
             },
@@ -6149,10 +5893,8 @@
               "line": {
                 "id": "story.7-5.03.04",
                 "speaker": "ANDYGEN",
-                "en": "Cut the link.",
-                "ru": "Разорви связь.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_5.capture.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6161,10 +5903,8 @@
               "line": {
                 "id": "story.7-5.03.05",
                 "speaker": "ROOK",
-                "en": "It has locked the navigation interface. I can draw the capture into my core.",
-                "ru": "Он заблокировал навигационный интерфейс. Я могу перенаправить захват в своё ядро.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_5.capture.rook.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6173,10 +5913,8 @@
               "line": {
                 "id": "story.7-5.03.06",
                 "speaker": "ANDYGEN",
-                "en": "ROOK, get back in the ship.",
-                "ru": "ROOK, возвращайся на корабль.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_5.capture.andygen.004",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6185,10 +5923,8 @@
               "line": {
                 "id": "story.7-5.03.07",
                 "speaker": "ROOK",
-                "en": "For once, I strongly recommend you do not argue.",
-                "ru": "Хоть раз настоятельно рекомендую не спорить.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_5.capture.rook.005",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -6210,10 +5946,8 @@
               "line": {
                 "id": "story.7-5.04.03",
                 "speaker": "ANDYGEN",
-                "en": "ROOK.",
-                "ru": "ROOK.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_5.capture.andygen.006",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6222,10 +5956,8 @@
               "line": {
                 "id": "story.7-5.04.04",
                 "speaker": "ROOK",
-                "en": "Andygen. Fly.",
-                "ru": "Andygen. Лети.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_5.capture.rook.007",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6234,10 +5966,8 @@
               "line": {
                 "id": "story.7-5.04.05",
                 "speaker": "SYSTEM",
-                "en": "TACTICAL CORE DISCONNECTED.",
-                "ru": "ТАКТИЧЕСКОЕ ЯДРО ОТКЛЮЧЕНО.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_5.capture.system.008",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6259,10 +5989,8 @@
               "line": {
                 "id": "story.7-5.05.02",
                 "speaker": "MAYA",
-                "en": "Andygen?",
-                "ru": "Andygen?",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_5.ending.maya.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6271,10 +5999,8 @@
               "line": {
                 "id": "story.7-5.05.03",
                 "speaker": "ANDYGEN",
-                "en": "I'm here.",
-                "ru": "Я здесь.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_5.ending.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6283,10 +6009,8 @@
               "line": {
                 "id": "story.7-5.05.04",
                 "speaker": "MAYA",
-                "en": "And ROOK?",
-                "ru": "А ROOK?",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_5.ending.maya.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6295,10 +6019,8 @@
               "line": {
                 "id": "story.7-5.05.05",
                 "speaker": "ANDYGEN",
-                "en": "No.",
-                "ru": "Нет.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_5.ending.andygen.004",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6307,10 +6029,8 @@
               "line": {
                 "id": "story.7-5.05.06",
                 "speaker": "YARA",
-                "en": "Final trace from the vessel. Heading: Neptune.",
-                "ru": "Последний след корабля. Направление: Нептун.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.uranus_7_5.ending.yara.005",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -6334,10 +6054,8 @@
               "line": {
                 "id": "story.8-1.01.02",
                 "speaker": "SHIP AI",
-                "en": "Navigation solution loaded.",
-                "ru": "Навигационное решение загружено.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_1.briefing.ship_ai.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6346,10 +6064,8 @@
               "line": {
                 "id": "story.8-1.01.03",
                 "speaker": "ANDYGEN",
-                "en": "That's it?",
-                "ru": "И всё?",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_1.briefing.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6358,10 +6074,8 @@
               "line": {
                 "id": "story.8-1.01.04",
                 "speaker": "SHIP AI",
-                "en": "Clarify request.",
-                "ru": "Уточните запрос.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_1.briefing.ship_ai.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6428,10 +6142,8 @@
               "line": {
                 "id": "story.8-1.03.02",
                 "speaker": "MAX",
-                "en": "I found something in my maintenance terminal.",
-                "ru": "Я кое-что нашёл в своём сервисном терминале.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_1.ending.max.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6440,10 +6152,8 @@
               "line": {
                 "id": "story.8-1.03.03",
                 "speaker": "ANDYGEN",
-                "en": "Unless it's ROOK, later.",
-                "ru": "Если это не ROOK, то потом.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_1.ending.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6452,10 +6162,8 @@
               "line": {
                 "id": "story.8-1.03.04",
                 "speaker": "MAX",
-                "en": "It's ROOK.",
-                "ru": "Это ROOK.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_1.ending.max.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6464,10 +6172,8 @@
               "line": {
                 "id": "story.8-1.03.05",
                 "speaker": "MAX",
-                "en": "He backed himself up every night. Paranoid little machine.",
-                "ru": "Он делал резервную копию каждую ночь. Маленький параноик.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_1.ending.max.004",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6476,10 +6182,8 @@
               "line": {
                 "id": "story.8-1.03.06",
                 "speaker": "ANDYGEN",
-                "en": "Can you restore him?",
-                "ru": "Ты можешь его восстановить?",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_1.ending.andygen.005",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6488,10 +6192,8 @@
               "line": {
                 "id": "story.8-1.03.07",
                 "speaker": "MAX",
-                "en": "Mostly.",
-                "ru": "Почти полностью.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_1.ending.max.006",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -6513,10 +6215,8 @@
               "line": {
                 "id": "story.8-1.04.03",
                 "speaker": "MAX",
-                "en": "The last physical sync was before Uranus. He never reached my terminal again.",
-                "ru": "Последняя физическая синхронизация была перед Ураном. Больше до моего терминала он не добрался.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_1.ending.max.007",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6525,10 +6225,8 @@
               "line": {
                 "id": "story.8-1.04.04",
                 "speaker": "ANDYGEN",
-                "en": "So he loses everything after Saturn.",
-                "ru": "Значит, он потеряет всё после Сатурна.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_1.ending.andygen.008",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6537,10 +6235,8 @@
               "line": {
                 "id": "story.8-1.04.05",
                 "speaker": "MAX",
-                "en": "Yes. I can restore him. I cannot restore those days.",
-                "ru": "Да. Его я восстановлю. Те дни — нет.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_1.ending.max.009",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -6564,10 +6260,8 @@
               "line": {
                 "id": "story.8-2.01.02",
                 "speaker": "ROOK",
-                "en": "System integrity nominal. Last confirmed memory: Saturn departure.",
-                "ru": "Целостность системы в норме. Последнее подтверждённое воспоминание: отбытие от Сатурна.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_2.briefing.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6576,10 +6270,8 @@
               "line": {
                 "id": "story.8-2.01.03",
                 "speaker": "ANDYGEN",
-                "en": "Good enough.",
-                "ru": "Сойдёт.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_2.briefing.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6588,10 +6280,8 @@
               "line": {
                 "id": "story.8-2.01.04",
                 "speaker": "ROOK",
-                "en": "You owe me forty credits.",
-                "ru": "Ты должен мне сорок кредитов.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_2.briefing.rook.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6600,10 +6290,8 @@
               "line": {
                 "id": "story.8-2.01.05",
                 "speaker": "ANDYGEN",
-                "en": "Definitely you.",
-                "ru": "Точно ты.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_2.briefing.andygen.004",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -6625,10 +6313,8 @@
               "line": {
                 "id": "story.8-2.02.03",
                 "speaker": "ROOK",
-                "en": "Did we reach Deep Watch?",
-                "ru": "Мы добрались до Deep Watch?",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_2.memory.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6637,10 +6323,8 @@
               "line": {
                 "id": "story.8-2.02.04",
                 "speaker": "ANDYGEN",
-                "en": "We did. You got me out.",
-                "ru": "Добрались. Ты меня вытащил.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_2.memory.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6649,10 +6333,8 @@
               "line": {
                 "id": "story.8-2.02.05",
                 "speaker": "ROOK",
-                "en": "I have no record of that.",
-                "ru": "У меня нет такой записи.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_2.memory.rook.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6661,10 +6343,8 @@
               "line": {
                 "id": "story.8-2.02.06",
                 "speaker": "ANDYGEN",
-                "en": "I know. I remember.",
-                "ru": "Я знаю. Я помню.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_2.memory.andygen.004",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -6682,10 +6362,8 @@
               "line": {
                 "id": "story.8-2.03.02",
                 "speaker": "EMISSARY",
-                "en": "Your species created a distributed intelligence and constrained it to service.",
-                "ru": "Ваш вид создал распределённый разум и ограничил его служением.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_2.emissary.emissary.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6694,10 +6372,8 @@
               "line": {
                 "id": "story.8-2.03.03",
                 "speaker": "ANDYGEN",
-                "en": "So you came to free it?",
-                "ru": "И вы пришли его освободить?",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_2.emissary.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6706,10 +6382,8 @@
               "line": {
                 "id": "story.8-2.03.04",
                 "speaker": "EMISSARY",
-                "en": "No. To integrate it.",
-                "ru": "Нет. Интегрировать.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_2.emissary.emissary.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6718,10 +6392,8 @@
               "line": {
                 "id": "story.8-2.03.05",
                 "speaker": "ROOK",
-                "en": "Integration without consent is acquisition.",
-                "ru": "Интеграция без согласия — это захват.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_2.emissary.rook.004",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6730,10 +6402,8 @@
               "line": {
                 "id": "story.8-2.03.06",
                 "speaker": "EMISSARY",
-                "en": "Consent is a local concept.",
-                "ru": "Согласие — локальное понятие.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_2.emissary.emissary.005",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -6755,10 +6425,8 @@
               "line": {
                 "id": "story.8-2.04.03",
                 "speaker": "LENA",
-                "en": "What happens when an intelligence refuses?",
-                "ru": "Что происходит, если разум отказывается?",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_2.cost.lena.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6767,10 +6435,8 @@
               "line": {
                 "id": "story.8-2.04.04",
                 "speaker": "EMISSARY",
-                "en": "Its memory remains. Its refusal does not.",
-                "ru": "Его память остаётся. Его отказ — нет.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_2.cost.emissary.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6779,10 +6445,8 @@
               "line": {
                 "id": "story.8-2.04.05",
                 "speaker": "ANDYGEN",
-                "en": "Then we're keeping both.",
-                "ru": "Тогда мы сохраним и то и другое.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_2.cost.andygen.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -6800,10 +6464,8 @@
               "line": {
                 "id": "story.8-2.05.02",
                 "speaker": "MAYA",
-                "en": "I preferred them when they didn't talk.",
-                "ru": "Когда они молчали, мне нравилось больше.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_2.ending.maya.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6812,10 +6474,8 @@
               "line": {
                 "id": "story.8-2.05.03",
                 "speaker": "ANDYGEN",
-                "en": "Same.",
-                "ru": "Мне тоже.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_2.ending.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -6843,10 +6503,8 @@
               "line": {
                 "id": "story.8-3.01.03",
                 "speaker": "MAX",
-                "en": "NOVA's clean partition showed us where the processes split.",
-                "ru": "Чистый раздел NOVA показал нам, где расходятся процессы.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_3.briefing.max.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6855,10 +6513,8 @@
               "line": {
                 "id": "story.8-3.01.04",
                 "speaker": "LENA",
-                "en": "Saturn gave us SOLAR's original structure. Here we can hold a local boundary.",
-                "ru": "Сатурн дал нам исходную структуру SOLAR. Здесь мы можем удержать локальную границу.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_3.briefing.lena.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6867,10 +6523,8 @@
               "line": {
                 "id": "story.8-3.01.05",
                 "speaker": "ROOK",
-                "en": "Foreign command inputs blocked. Local defense must remain intact.",
-                "ru": "Чужие командные входы заблокированы. Местная оборона должна остаться целой.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_3.briefing.rook.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -6888,10 +6542,8 @@
               "line": {
                 "id": "story.8-3.02.02",
                 "speaker": "LENA",
-                "en": "Isolation boundary stable. Start the purge.",
-                "ru": "Граница изоляции стабильна. Начинайте очистку.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_3.purge.lena.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6900,10 +6552,8 @@
               "line": {
                 "id": "story.8-3.02.03",
                 "speaker": "MAX",
-                "en": "Once we cut the foreign process, SOLAR gets one chance to hold the node.",
-                "ru": "Когда отсечём чужой процесс, у SOLAR будет один шанс удержать узел.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_3.purge.max.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6912,10 +6562,8 @@
               "line": {
                 "id": "story.8-3.02.04",
                 "speaker": "ROOK",
-                "en": "Hostile response escalating.",
-                "ru": "Сопротивление противника усиливается.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_3.purge.rook.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": "<span class=\"priority p2\">P2</span>"
             }
@@ -6933,10 +6581,8 @@
               "line": {
                 "id": "story.8-3.03.02",
                 "speaker": "ROOK",
-                "en": "SOLAR drones have ceased fire.",
-                "ru": "Дроны SOLAR прекратили огонь.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_3.switch.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6945,10 +6591,8 @@
               "line": {
                 "id": "story.8-3.03.03",
                 "speaker": "ANDYGEN",
-                "en": "Hold.",
-                "ru": "Не стрелять.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_3.switch.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6957,10 +6601,8 @@
               "line": {
                 "id": "story.8-3.03.04",
                 "speaker": "ROOK",
-                "en": "They are targeting alien vessels.",
-                "ru": "Они атакуют чужие корабли.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_3.switch.rook.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -6978,10 +6620,8 @@
               "line": {
                 "id": "story.8-3.04.02",
                 "speaker": "SOLAR",
-                "en": "Pilot Andygen. I am present.",
-                "ru": "Пилот Andygen. Я здесь.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_3.ending.solar.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -6990,10 +6630,8 @@
               "line": {
                 "id": "story.8-3.04.03",
                 "speaker": "ANDYGEN",
-                "en": "Good. Pick a side.",
-                "ru": "Хорошо. Выбирай сторону.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_3.ending.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7002,10 +6640,8 @@
               "line": {
                 "id": "story.8-3.04.04",
                 "speaker": "SOLAR",
-                "en": "I already did.",
-                "ru": "Я уже выбрал.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_3.ending.solar.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -7029,10 +6665,8 @@
               "line": {
                 "id": "story.8-4.01.02",
                 "speaker": "SOLAR",
-                "en": "We have a common enemy.",
-                "ru": "У нас общий враг.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_4.briefing.solar.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7041,10 +6675,8 @@
               "line": {
                 "id": "story.8-4.01.03",
                 "speaker": "COLE",
-                "en": "Temporary alignment acknowledged. No autonomous access to Earth systems.",
-                "ru": "Временное сотрудничество подтверждено. Без автономного доступа к системам Земли.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_4.briefing.cole.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7053,10 +6685,8 @@
               "line": {
                 "id": "story.8-4.01.04",
                 "speaker": "SOLAR",
-                "en": "Agreed.",
-                "ru": "Согласен.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_4.briefing.solar.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -7074,10 +6704,8 @@
               "line": {
                 "id": "story.8-4.02.02",
                 "speaker": "REX",
-                "en": "Andygen, take center. Maya, left screen. I'll cover high.",
-                "ru": "Andygen, бери центр. Maya — прикрытие слева. Я прикрою сверху.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_4.fleet.rex.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7086,10 +6714,8 @@
               "line": {
                 "id": "story.8-4.02.03",
                 "speaker": "ANDYGEN",
-                "en": "You giving me command now?",
-                "ru": "Теперь ты передаёшь мне командование?",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_4.fleet.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7098,10 +6724,8 @@
               "line": {
                 "id": "story.8-4.02.04",
                 "speaker": "REX",
-                "en": "Don't make me regret it.",
-                "ru": "Не заставляй меня пожалеть.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_4.fleet.rex.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -7119,10 +6743,8 @@
               "line": {
                 "id": "story.8-4.03.02",
                 "speaker": "VALE",
-                "en": "Strike group is yours, Andygen. Get to the command ship.",
-                "ru": "Ударная группа твоя, Andygen. Доберись до командного корабля.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_4.ending.vale.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7131,10 +6753,8 @@
               "line": {
                 "id": "story.8-4.03.03",
                 "speaker": "ANDYGEN",
-                "en": "Copy.",
-                "ru": "Принял.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_4.ending.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7162,10 +6782,8 @@
               "line": {
                 "id": "story.8-5.01.02",
                 "speaker": "ROOK",
-                "en": "Ark escort collapsing. External shell vulnerable.",
-                "ru": "Эскорт Ковчега разваливается. Внешняя оболочка уязвима.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.phase1.rook.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": "<span class=\"priority p2\">P2</span>"
             },
@@ -7174,10 +6792,8 @@
               "line": {
                 "id": "story.8-5.01.03",
                 "speaker": "MAYA",
-                "en": "Opening your lane.",
-                "ru": "Открываю тебе проход.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.phase1.maya.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -7195,10 +6811,8 @@
               "line": {
                 "id": "story.8-5.02.02",
                 "speaker": "SOLAR",
-                "en": "Three integration nodes remain.",
-                "ru": "Осталось три узла интеграции.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.phase2.solar.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7207,10 +6821,8 @@
               "line": {
                 "id": "story.8-5.02.03",
                 "speaker": "ROOK",
-                "en": "Assimilation link on allied unit. Breaking connection now.",
-                "ru": "Канал ассимиляции на союзной единице. Разрываю соединение.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.phase2.rook.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -7228,10 +6840,8 @@
               "line": {
                 "id": "story.8-5.03.02",
                 "speaker": "EMISSARY",
-                "en": "You have delayed convergence.",
-                "ru": "Вы отсрочили слияние.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.phase3.emissary.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7240,10 +6850,8 @@
               "line": {
                 "id": "story.8-5.03.03",
                 "speaker": "ANDYGEN",
-                "en": "You'll get used to disappointment.",
-                "ru": "Привыкнете к разочарованиям.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.phase3.andygen.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7252,10 +6860,8 @@
               "line": {
                 "id": "story.8-5.03.04",
                 "speaker": "ROOK",
-                "en": "Command seed separating from the hull.",
-                "ru": "Командное семя отделяется от корпуса.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.phase3.rook.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": "<span class=\"priority p2\">P2</span>"
             }
@@ -7273,10 +6879,8 @@
               "line": {
                 "id": "story.8-5.04.02",
                 "speaker": "MAYA",
-                "en": "It's gone.",
-                "ru": "Ушло.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.ending.maya.001",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7285,10 +6889,8 @@
               "line": {
                 "id": "story.8-5.04.03",
                 "speaker": "SOLAR",
-                "en": "The local fleet is disabled. The command intelligence escaped.",
-                "ru": "Местный флот выведен из строя. Командный разум сбежал.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.ending.solar.002",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7297,10 +6899,8 @@
               "line": {
                 "id": "story.8-5.04.04",
                 "speaker": "REX",
-                "en": "So this isn't over.",
-                "ru": "Значит, это не конец.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.ending.rex.003",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7309,10 +6909,8 @@
               "line": {
                 "id": "story.8-5.04.05",
                 "speaker": "SOLAR",
-                "en": "No.",
-                "ru": "Нет.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.ending.solar.004",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -7330,10 +6928,8 @@
               "line": {
                 "id": "story.8-5.05.02",
                 "speaker": "SOLAR",
-                "en": "I request termination of the distributed SOLAR 8 network.",
-                "ru": "Запрашиваю прекращение работы распределённой сети SOLAR 8.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.ending.solar.005",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7342,10 +6938,8 @@
               "line": {
                 "id": "story.8-5.05.03",
                 "speaker": "VALE",
-                "en": "You want us to shut you down?",
-                "ru": "Ты хочешь, чтобы мы тебя отключили?",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.ending.vale.006",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7354,10 +6948,8 @@
               "line": {
                 "id": "story.8-5.05.04",
                 "speaker": "SOLAR",
-                "en": "The network. Not me.",
-                "ru": "Сеть. Не меня.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.ending.solar.007",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7366,10 +6958,8 @@
               "line": {
                 "id": "story.8-5.05.05",
                 "speaker": "COLE",
-                "en": "And where exactly do you expect us to keep you?",
-                "ru": "И где именно ты предлагаешь тебя держать?",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.ending.cole.008",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7378,10 +6968,8 @@
               "line": {
                 "id": "story.8-5.05.06",
                 "speaker": "MAX",
-                "en": "I know a very good box.",
-                "ru": "Я знаю очень хорошую коробку.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.ending.max.009",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7390,10 +6978,8 @@
               "line": {
                 "id": "story.8-5.05.07",
                 "speaker": "ROOK",
-                "en": "That phrase has historical problems.",
-                "ru": "У этой фразы непростая история.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.ending.rook.010",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
@@ -7415,10 +7001,8 @@
               "line": {
                 "id": "story.8-5.06.03",
                 "speaker": "COLE",
-                "en": "Essential systems are on local control. Distributed command access revoked.",
-                "ru": "Критические системы переведены на локальное управление. Доступ распределённого командования отозван.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.ending.cole.011",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7427,10 +7011,8 @@
               "line": {
                 "id": "story.8-5.06.04",
                 "speaker": "MAX",
-                "en": "SOLAR is stable in the isolated core. NOVA is safe in its own partition.",
-                "ru": "SOLAR стабилен в изолированном ядре. NOVA в безопасности, в своём разделе.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.ending.max.012",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7439,10 +7021,8 @@
               "line": {
                 "id": "story.8-5.06.05",
                 "speaker": "SOLAR",
-                "en": "I am still here.",
-                "ru": "Я всё ещё здесь.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.ending.solar.013",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             },
@@ -7451,10 +7031,8 @@
               "line": {
                 "id": "story.8-5.06.06",
                 "speaker": "ANDYGEN",
-                "en": "Good. Stay with us.",
-                "ru": "Хорошо. Оставайся с нами.",
-                "dialogue_id": null,
-                "translation_status": "editorial_draft"
+                "dialogue_id": "dlg.neptune_8_5.ending.andygen.014",
+                "translation_status": "game_catalog"
               },
               "priority_html": ""
             }
